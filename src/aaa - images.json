@@ -1,0 +1,5241 @@
+[
+    {
+        "imageId": "image26",
+        "objectType": "erpForm",
+        "screenTitle": "Obchodní partneři",
+        "erpModule": "CRM / Obchodní partneři",
+        "semanticSummary": "Evidence a správa obchodních partnerů včetně tisku a exportu seznamů partnerů.",
+        "businessProcess": "Správa kmenových dat obchodních partnerů, tisk sestav a export dat.",
+        "importantFields": [
+            "Kód obchodního partnera",
+            "Obchodní partner",
+            "IČO",
+            "DIČ",
+            "Obec",
+            "Ulice",
+            "Typ tisku",
+            "Formát souboru",
+            "Počet výtisků",
+            "Jazyk výstupu"
+        ],
+        "actions": [
+            "Nový partner",
+            "Struktura organizace",
+            "Organizační jednotky",
+            "Náhled",
+            "Spustit",
+            "Tisk",
+            "Export",
+            "E-mail"
+        ],
+        "ocrText": "Obchodní partneři Seznam Spojení Obchodní údaje Ostatní údaje Kód obchodního partnera Obchodní partner IČO DIČ Obec Ulice Nový partner Struktura organizace Organizační jednotky Komunikátor pro uživatelské tiskové výstupy Název tisku Typ výstupu Formát souboru Počet výtisků Jazyk výstupu Náhled Spustit Tisk Export E-mail",
+        "keywords": [
+            "obchodní partner",
+            "CRM",
+            "adresář firem",
+            "tisk sestav",
+            "export dat",
+            "IČO",
+            "DIČ",
+            "partner management"
+        ],
+        "searchText": "Evidence obchodních partnerů, tiskové sestavy partnerů, export seznamů firem, správa partnerů podle IČO a DIČ."
+    },
+    {
+        "imageId": "image27",
+        "objectType": "erpForm",
+        "screenTitle": "Nový obchodní partner",
+        "erpModule": "CRM / Obchodní partneři",
+        "semanticSummary": "Založení nového obchodního partnera včetně validace DIČ a adresních údajů.",
+        "businessProcess": "Registrace obchodního partnera a kontrola legislativních údajů.",
+        "importantFields": [
+            "Obchodní partner",
+            "Kód obchodního partnera",
+            "IČO",
+            "DIČ",
+            "Plátce DPH",
+            "Ulice",
+            "Obec",
+            "PSČ",
+            "Kraj",
+            "Stát",
+            "Mobil",
+            "Telefon",
+            "Název skupiny"
+        ],
+        "actions": [
+            "Obchodní rejstřík",
+            "Kontrola DIČ",
+            "ARES",
+            "Kontrola plátce DPH",
+            "Insolvenční rejstřík",
+            "OK"
+        ],
+        "ocrText": "Nový obchodní partner Obchodní partner Kód obchodního partnera Doplňkový název obch. part. IČO DIČ Plátce DPH Adresa Ulice Obec PSČ Okres Kraj Stát Spojení Mobil Telefon Skupiny Obchodní rejstřík Kontrola DIČ ARES Kontrola plátce DPH Insolvenční rejstřík Informace Partner s uvedeným DIČ je registrován jako SPOLEHLIVÝ plátce DPH",
+        "keywords": [
+            "nový partner",
+            "registrace firmy",
+            "DIČ",
+            "DPH",
+            "ARES",
+            "obchodní rejstřík",
+            "insolvenční rejstřík",
+            "CRM"
+        ],
+        "searchText": "Založení nového obchodního partnera s kontrolou DIČ, validací plátce DPH a načtením údajů z registrů."
+    },
+    {
+        "imageId": "image28",
+        "objectType": "erpForm",
+        "screenTitle": "Obchodní partneři - Obchodní údaje",
+        "erpModule": "CRM / Prodej a nákup",
+        "semanticSummary": "Nastavení obchodních podmínek partnera pro prodej a nákup.",
+        "businessProcess": "Správa obchodních podmínek, cen, splatností a dodacích parametrů partnera.",
+        "importantFields": [
+            "Bonita odběratele",
+            "Měna prodej",
+            "Plnění prodej",
+            "Způsob úhrady prodej",
+            "Způsob dopravy prodej",
+            "Splatnost faktur prodej",
+            "Bonita dodavatele",
+            "Měna nákup",
+            "Způsob úhrady nákup",
+            "Splatnost faktur nákup",
+            "Limit náhradního plnění",
+            "Priorita partnera",
+            "Plátce DPH",
+            "Individuální sleva"
+        ],
+        "actions": [
+            "Adresy",
+            "Dokumentace",
+            "Hodnocení",
+            "Dodací podmínky",
+            "Akční ceny zboží",
+            "Ceníky",
+            "Přehledy",
+            "Rejstříky",
+            "Mapy",
+            "Další údaje",
+            "Další operace",
+            "Tisk",
+            "Definice skonta",
+            "Výpočet splatnosti"
+        ],
+        "ocrText": "Obchodní partneři Obchodní údaje Kód obchodního partnera Obchodní partner Skupina obchodního partnera Bonita odběratele Měna prodej Plnění prodej Způsob úhrady prodej Způsob dopravy prodej Splatnost faktur prodej Bonita dodavatele Měna nákup Způsob úhrady nákup Splatnost faktur nákup Individuální sleva Dodací podmínky při prodeji zboží Akční ceny zboží Ceníky Přehledy Rejstříky Další operace Tisk",
+        "keywords": [
+            "obchodní podmínky",
+            "prodej",
+            "nákup",
+            "splatnost",
+            "dodací podmínky",
+            "ceníky",
+            "sleva",
+            "partner"
+        ],
+        "searchText": "Nastavení obchodních podmínek partnera pro prodej a nákup včetně splatností, cen, dopravy a individuálních slev."
+    },
+    {
+        "imageId": "image29",
+        "objectType": "erpForm",
+        "screenTitle": "Dodací adresy",
+        "erpModule": "CRM / Logistika",
+        "semanticSummary": "Správa dodacích adres a organizačních jednotek obchodních partnerů.",
+        "businessProcess": "Evidence dodacích míst partnerů a jejich organizačních jednotek.",
+        "importantFields": [
+            "Hlavní adresa",
+            "Kód obchodního partnera",
+            "IČO",
+            "Název organizace nebo organizační jednotky",
+            "Obec",
+            "Ulice",
+            "PSČ"
+        ],
+        "actions": [
+            "Detail"
+        ],
+        "ocrText": "Dodací adresy Hlavní adresa Kód obchodního partnera IČO Název organizace nebo organizační jednotky Obec Ulice PSČ Detail",
+        "keywords": [
+            "dodací adresa",
+            "organizační jednotka",
+            "partner",
+            "logistika",
+            "adresa doručení"
+        ],
+        "searchText": "Evidence dodacích adres a organizačních jednotek obchodních partnerů pro logistiku a doručování."
+    },
+    {
+        "imageId": "image30",
+        "objectType": "erpForm",
+        "screenTitle": "Osoby",
+        "erpModule": "CRM / Kontakty",
+        "semanticSummary": "Evidence osob a kontaktních údajů navázaných na obchodní partnery.",
+        "businessProcess": "Správa kontaktů, osobních údajů a komunikačních spojení.",
+        "importantFields": [
+            "Příjmení",
+            "Jméno",
+            "Pohlaví",
+            "Titul před jménem",
+            "Titul za jménem",
+            "Oslovení osoby",
+            "Datum narození",
+            "Rodné číslo",
+            "Obec",
+            "Ulice",
+            "PSČ",
+            "Typ spojení",
+            "Spojení",
+            "Obchodní partner"
+        ],
+        "actions": [
+            "Nová osoba",
+            "Fotografie osoby",
+            "Členství v org.",
+            "Spojení",
+            "Zařazení do skupin"
+        ],
+        "ocrText": "Osoby Příjmení Jméno Pohlaví Titul před jménem Titul za jménem Oslovení osoby Datum narození Rodné číslo Obec Ulice PSČ Nová osoba Fotografie osoby Členství v org. Spojení Zařazení do skupin Typ spojení Spojení Typ spojení pro synchronizaci Obchodní partner E-mail Mobil",
+        "keywords": [
+            "osoby",
+            "kontakty",
+            "CRM",
+            "e-mail",
+            "telefon",
+            "rodné číslo",
+            "obchodní partner"
+        ],
+        "searchText": "Evidence osob a kontaktů navázaných na obchodní partnery včetně e-mailů, telefonů a organizačních vazeb."
+    },
+    {
+        "imageId": "image22",
+        "objectType": "erpForm",
+        "screenTitle": "Operativní plán s požadavky na čerpání materiálu",
+        "erpModule": "Výroba / Materiálové plánování",
+        "semanticSummary": "Operativní plánování požadavků na čerpání materiálu pro výrobu.",
+        "businessProcess": "Plánování spotřeby materiálu a kontrola zásob pro výrobní operace.",
+        "importantFields": [
+            "Období",
+            "Kód zboží",
+            "Název zboží",
+            "MJ",
+            "Množství plán",
+            "Množství celkem",
+            "Stav zásob za všechny sklady",
+            "Filter",
+            "GroupBy",
+            "Having"
+        ],
+        "actions": [
+            "Preview"
+        ],
+        "ocrText": "Operativní plán s požadavky na čerpání materiálu Položky Období Kód zboží Název zboží MJ Množství plán Množství celkem Informace o formuláři Dataset Filter GroupBy Having Stav zásob za všechny sklady",
+        "keywords": [
+            "materiálové plánování",
+            "výroba",
+            "čerpání materiálu",
+            "zásoby",
+            "operativní plán",
+            "MRP"
+        ],
+        "searchText": "Operativní plánování čerpání materiálu pro výrobu s kontrolou zásob a plánovaných množství."
+    },
+    {
+        "imageId": "image23",
+        "objectType": "erpForm",
+        "screenTitle": "Makra záznamů",
+        "erpModule": "Administrace / Automatizace",
+        "semanticSummary": "Správa a editace maker a automatizačních skriptů nad ERP daty.",
+        "businessProcess": "Automatizace operací, úpravy dat a skriptování ERP procesů.",
+        "importantFields": [
+            "Název makra",
+            "Procedure",
+            "DS_Pom",
+            "SourceName",
+            "UserLang",
+            "ID",
+            "Makro",
+            "Detail",
+            "Technický popis",
+            "Poznámka"
+        ],
+        "actions": [
+            "Použít makra"
+        ],
+        "ocrText": "Makra záznamů Název makra Makro Detail Technický popis Poznámka Procedure DS_Pom integer string begin end SourceName UserLang Použít makra",
+        "keywords": [
+            "makra",
+            "automatizace",
+            "skripty",
+            "administrace",
+            "ERP customizace",
+            "procedury"
+        ],
+        "searchText": "Správa maker a automatizačních skriptů ERP systému pro úpravy dat a automatické operace."
+    },
+    {
+        "imageId": "image31",
+        "objectType": "erpForm",
+        "screenTitle": "Produkt - kalkulace cen",
+        "erpModule": "Výroba / Kalkulace",
+        "semanticSummary": "Kalkulace nákladových a skladových cen vlastních výrobků a polotovarů.",
+        "businessProcess": "Výpočet výrobních nákladů, kalkulace materiálu, práce a režijních nákladů.",
+        "importantFields": [
+            "Kód výrobku",
+            "Interní kód výrobku",
+            "Název výrobku",
+            "Hodnota za MJ",
+            "Množství za MJ",
+            "Kalkulační cena skladová",
+            "Datum kalkulace",
+            "Technologická dávka",
+            "Měna"
+        ],
+        "actions": [
+            "Výpočet",
+            "Položky",
+            "Kalkulace",
+            "Organizace",
+            "Přehled"
+        ],
+        "ocrText": "Produkt - kalkulace cen Kód výrobku Interní kód výrobku Název výrobku Pořadí Kód položky Název položky Hodnota za MJ Množství za MJ Kalkulační ceny vlastních výrobků, polotovarů a materiálů Kalkulační cena skladová Datum kalkulace Technologická dávka",
+        "keywords": [
+            "kalkulace ceny",
+            "výrobek",
+            "polotovar",
+            "náklady výroby",
+            "materiál",
+            "výrobní kalkulace"
+        ],
+        "searchText": "Kalkulace skladových a výrobních cen produktů podle materiálu, mezd, kooperací a technologických dávek."
+    },
+    {
+        "imageId": "image32",
+        "objectType": "erpForm",
+        "screenTitle": "Seznam strojů a zařízení",
+        "erpModule": "Výroba / Údržba",
+        "semanticSummary": "Evidence výrobních strojů a zařízení včetně kapacit a odstávek.",
+        "businessProcess": "Správa výrobních zařízení, plánování kapacit a evidence provozních parametrů.",
+        "importantFields": [
+            "Identifikátor stroje",
+            "Název stroje",
+            "Výrobní číslo",
+            "Typ kalendáře",
+            "Evidenční číslo",
+            "Automaticky generovat kapacity",
+            "Životnost"
+        ],
+        "actions": [
+            "Popis",
+            "Obrázek",
+            "Technologie",
+            "Operace stroje",
+            "Odstávky",
+            "Tvorba odstávek",
+            "Kapacity plán",
+            "Pracovní listy",
+            "Vyřazení zařízení"
+        ],
+        "ocrText": "Seznam strojů a zařízení Identifikátor stroje Název stroje zařízení Výrobní číslo Typ kalendáře Evidenční číslo Automaticky generovat kapacity Technologie Operace stroje Odstávky Kapacity plán",
+        "keywords": [
+            "stroje",
+            "zařízení",
+            "kapacity",
+            "údržba",
+            "výroba",
+            "odstávky"
+        ],
+        "searchText": "Evidence výrobních strojů a zařízení s plánováním kapacit, odstávek a technologických vazeb."
+    },
+    {
+        "imageId": "image33",
+        "objectType": "erpForm",
+        "screenTitle": "Zařízení servisovaná",
+        "erpModule": "Servis / Údržba",
+        "semanticSummary": "Správa servisovaných zařízení a plánů preventivní údržby.",
+        "businessProcess": "Evidence servisních zásahů, plánování pravidelné údržby a technických kontrol.",
+        "importantFields": [
+            "Kód akce",
+            "Identifikátor zařízení",
+            "Název zařízení",
+            "Katalogový název produktu",
+            "Kód procesu",
+            "Název procesu",
+            "Perioda",
+            "Datum posledního provedení",
+            "Datum příštího provedení"
+        ],
+        "actions": [
+            "Dokumentace",
+            "Odstávky",
+            "Kapacity plán",
+            "Předepsaná údržba",
+            "Servisní zásahy",
+            "Servisní doklady",
+            "Náklady výnosy",
+            "Firmware",
+            "Parametry statku",
+            "Generovat hromadně",
+            "Přeplánování zásahů"
+        ],
+        "ocrText": "Zařízení servisovaná Kód akce Identifikátor zařízení Název zařízení Předepsaná údržba Kód procesu Název procesu Perioda Datum posledního provedení Datum příštího provedení Generovat hromadně Servisní zásahy",
+        "keywords": [
+            "servis",
+            "údržba",
+            "zařízení",
+            "preventivní údržba",
+            "servisní zásahy",
+            "technická kontrola"
+        ],
+        "searchText": "Správa servisovaných zařízení a plánování pravidelné údržby, technických kontrol a servisních zásahů."
+    },
+    {
+        "imageId": "image34",
+        "objectType": "erpForm",
+        "screenTitle": "Uživatelé systému",
+        "erpModule": "Administrace / Bezpečnost",
+        "semanticSummary": "Správa uživatelů systému, přihlašovacích účtů a bezpečnostních nastavení.",
+        "businessProcess": "Administrace uživatelských účtů, autentizace a konfigurace oprávnění.",
+        "importantFields": [
+            "Název uživatele",
+            "Přihlašovací jméno",
+            "Heslo",
+            "Jazyk",
+            "Způsob připojení",
+            "Platnost od",
+            "Platnost do",
+            "Datum posledního přihlášení",
+            "Politika hesel",
+            "LDAP autentikace"
+        ],
+        "actions": [
+            "Přihlašovací účty",
+            "Skupiny účtů",
+            "Konfigurace aplikací",
+            "Správa uživatelů",
+            "Blokované licence",
+            "Práva na funkce",
+            "Práva na údaje",
+            "Práva na záznamy",
+            "Aplikace práv",
+            "Export a import",
+            "Nastavit účty",
+            "Tisk"
+        ],
+        "ocrText": "Uživatelé systému Přihlašovací účty uživatele Přihlašovací jméno Heslo Jazyk Způsob připojení Datum posledního přihlášení Politika hesel LDAP autentikace Práva na funkce Práva na údaje",
+        "keywords": [
+            "uživatelé",
+            "bezpečnost",
+            "přihlášení",
+            "účty",
+            "oprávnění",
+            "LDAP"
+        ],
+        "searchText": "Správa uživatelů ERP systému, přihlašovacích účtů, autentizace a bezpečnostních oprávnění."
+    },
+    {
+        "imageId": "image35",
+        "objectType": "erpForm",
+        "screenTitle": "Práva na programové funkce",
+        "erpModule": "Administrace / Oprávnění",
+        "semanticSummary": "Nastavení oprávnění uživatelů a skupin k funkcím ERP systému.",
+        "businessProcess": "Řízení přístupových práv k modulům, funkcím a operacím systému.",
+        "importantFields": [
+            "Název skupiny",
+            "Spuštění",
+            "Vkládání",
+            "Úpravy",
+            "Mazání",
+            "Platnost"
+        ],
+        "actions": [
+            "Zapsat právo",
+            "Smazat právo"
+        ],
+        "ocrText": "Práva na programové funkce Archivace dat Docházka Finance Insolvenční rejstřík Komunikace s partnery Konfigurace a správa systému Spuštění Vkládání Úpravy Mazání Platnost Zapsat právo Smazat právo",
+        "keywords": [
+            "oprávnění",
+            "práva",
+            "role",
+            "bezpečnost",
+            "administrace",
+            "přístupová práva"
+        ],
+        "searchText": "Nastavení práv uživatelů a skupin k funkcím ERP systému včetně oprávnění pro spuštění, úpravy a mazání."
+    },
+    {
+        "imageId": "image36",
+        "objectType": "erpForm",
+        "screenTitle": "Číselník zboží",
+        "erpModule": "Sklady / Kmenová data",
+        "semanticSummary": "Centrální evidence zboží a produktů včetně skladových a cenových parametrů.",
+        "businessProcess": "Správa kmenových dat zboží, cen, skladových jednotek a DPH.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Skladová MJ",
+            "Celocíselná skladová MJ",
+            "DPH",
+            "Skladová položka",
+            "Kalkulační cena",
+            "Věcná skupina"
+        ],
+        "actions": [
+            "Stav zásob",
+            "Dodací podmínky",
+            "Cenotvorba",
+            "Zařazení do skupin",
+            "Dokumentace",
+            "Evidenční jednotky",
+            "Způsoby balení",
+            "Sestavy",
+            "Umístění a sklady"
+        ],
+        "ocrText": "Číselník zboží Kód zboží Název zboží Skladová MJ DPH Kalkulační cena Stav zásob Dodací podmínky Cenotvorba Evidenční jednotky Způsoby balení",
+        "keywords": [
+            "zboží",
+            "produkt",
+            "sklad",
+            "kmenová data",
+            "DPH",
+            "cenotvorba"
+        ],
+        "searchText": "Evidence zboží a produktů v ERP včetně skladových jednotek, cen, DPH a dodacích podmínek."
+    },
+    {
+        "imageId": "image37",
+        "objectType": "erpForm",
+        "screenTitle": "Evidenční jednotky produktu a jejich přepočty",
+        "erpModule": "Sklady / Měrné jednotky",
+        "semanticSummary": "Definice měrných a evidenčních jednotek produktu a jejich převodů.",
+        "businessProcess": "Správa jednotek měření a přepočtových koeficientů pro sklad a výrobu.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Skladová MJ",
+            "Název měrné jednotky",
+            "Přednabízet",
+            "Výchozí měrná jednotka",
+            "Počet MJ výchozích",
+            "Cílová měrná jednotka",
+            "Přepočítací koeficient"
+        ],
+        "actions": [],
+        "ocrText": "Evidenční jednotky produktu a jejich přepočty Kód zboží Název zboží Skladová MJ Název měrné jednotky Výchozí měrná jednotka Přepočítací koeficient",
+        "keywords": [
+            "měrné jednotky",
+            "přepočty",
+            "skladová MJ",
+            "výroba",
+            "koeficient"
+        ],
+        "searchText": "Správa evidenčních a měrných jednotek produktu včetně převodních koeficientů mezi jednotkami."
+    },
+    {
+        "imageId": "image38",
+        "objectType": "erpForm",
+        "screenTitle": "Konfigurace prodeje a nákupu",
+        "erpModule": "Prodej / Nákup",
+        "semanticSummary": "Globální konfigurace pravidel prodeje, nákupu a cenotvorby.",
+        "businessProcess": "Nastavení obchodních pravidel pro objednávky, ceny a slevy.",
+        "importantFields": [
+            "Množstevní slevy",
+            "Uplatnění individuální slevy",
+            "Závaznost cen",
+            "Platnost prodejních cen",
+            "Plnění nákupní ceny dle množství",
+            "Aktualizovat podmínky nákupu dle katalogu"
+        ],
+        "actions": [],
+        "ocrText": "Konfigurace prodeje a nákupu Prodej a nákup Cenotvorba Aktualizace cen Množstevní slevy Závaznost cen Platnost prodejních cen Plnění nákupní ceny dle množství",
+        "keywords": [
+            "konfigurace",
+            "prodej",
+            "nákup",
+            "cenotvorba",
+            "slevy",
+            "obchodní pravidla"
+        ],
+        "searchText": "Konfigurace obchodních pravidel pro prodej a nákup včetně cenotvorby, slev a závaznosti cen."
+    },
+    {
+        "imageId": "image39",
+        "objectType": "erpForm",
+        "screenTitle": "Přehled dodacích podmínek při prodeji zboží",
+        "erpModule": "Prodej / Cenotvorba",
+        "semanticSummary": "Správa prodejních cen a dodacích podmínek pro odběratele.",
+        "businessProcess": "Nastavení individuálních cenových podmínek a množstevních cen.",
+        "importantFields": [
+            "Kód zboží",
+            "Obchodní partner",
+            "Prodejní cena bez DPH",
+            "Měna",
+            "Slevy přirážky",
+            "Platnost ceny od",
+            "Platnost ceny do",
+            "Množství od",
+            "Množství do",
+            "Prodejní cena s DPH"
+        ],
+        "actions": [
+            "Časové intervaly",
+            "Odběratelé parametry"
+        ],
+        "ocrText": "Přehled dodacích podmínek při prodeji zboží Kód zboží Obchodní partner Prodejní cena bez DPH Platnost ceny od Platnost ceny do Množství od Množství do",
+        "keywords": [
+            "prodejní ceny",
+            "dodací podmínky",
+            "odběratel",
+            "cenotvorba",
+            "slevy"
+        ],
+        "searchText": "Správa prodejních cen a dodacích podmínek zboží podle odběratele, období a množství."
+    },
+    {
+        "imageId": "image40",
+        "objectType": "erpForm",
+        "screenTitle": "Přehled dodacích podmínek při nákupu zboží",
+        "erpModule": "Nákup",
+        "semanticSummary": "Evidence nákupních podmínek a dodavatelských parametrů pro zboží.",
+        "businessProcess": "Správa nákupních cen, dodacích lhůt a minimálních objednávek.",
+        "importantFields": [
+            "Dodavatel",
+            "Hlavní dodavatel",
+            "Záruka",
+            "Sjednaná dodací lhůta",
+            "Objednací MJ",
+            "Minimální objednací množství",
+            "Objednací dávka"
+        ],
+        "actions": [],
+        "ocrText": "Přehled dodacích podmínek při nákupu zboží Dodavatel Hlavní dodavatel Záruka Sjednaná dodací lhůta Objednací MJ Minimální objednací množství",
+        "keywords": [
+            "nákup",
+            "dodavatel",
+            "dodací podmínky",
+            "nákupní ceny",
+            "objednávky"
+        ],
+        "searchText": "Správa nákupních podmínek zboží včetně dodavatelů, dodacích lhůt a minimálních objednávek."
+    },
+    {
+        "imageId": "image41",
+        "objectType": "erpForm",
+        "screenTitle": "Věcné skupiny zboží",
+        "erpModule": "Sklady / Klasifikace",
+        "semanticSummary": "Kategorizace zboží do věcných skupin pro cenotvorbu a reporting.",
+        "businessProcess": "Správa klasifikace produktů a vazeb produktů do skupin.",
+        "importantFields": [
+            "Věcná skupina zboží",
+            "Název věcné skupiny",
+            "Manipulační doba",
+            "Podléhá schvalování",
+            "Skupina parametrů",
+            "Kód zboží",
+            "Název zboží"
+        ],
+        "actions": [
+            "Zboží ve skupině",
+            "Multivýběr zboží"
+        ],
+        "ocrText": "Věcné skupiny zboží Název věcné skupiny Manipulační doba Podléhá schvalování Příslušnost zboží do věcné skupiny",
+        "keywords": [
+            "věcná skupina",
+            "klasifikace zboží",
+            "kategorie",
+            "produktová skupina"
+        ],
+        "searchText": "Správa věcných skupin zboží a zařazení produktů do kategorií pro reporting a cenotvorbu."
+    },
+    {
+        "imageId": "image42",
+        "objectType": "erpForm",
+        "screenTitle": "Skupiny podrobně sledovaného zboží",
+        "erpModule": "Sklady / Traceability",
+        "semanticSummary": "Definice skupin podrobně sledovaného zboží s rozlišovacími atributy.",
+        "businessProcess": "Sledování šarží, expirací a atributů zboží v logistických procesech.",
+        "importantFields": [
+            "Skupina podrobného sledování zboží",
+            "Název skupiny",
+            "Kontrola rozpadu",
+            "Sledování v dokladech",
+            "Název atributu",
+            "Výchozí hodnota"
+        ],
+        "actions": [
+            "Rozlišovací atributy"
+        ],
+        "ocrText": "Skupiny podrobně sledovaného zboží Kontrola rozpadu Sledování v dokladech Rozlišovací atributy Čárový kód Datum expirace",
+        "keywords": [
+            "traceability",
+            "šarže",
+            "expirace",
+            "sledované zboží",
+            "čárový kód"
+        ],
+        "searchText": "Definice skupin sledovaného zboží s atributy jako čárový kód a datum expirace pro logistiku a sklady."
+    },
+    {
+        "imageId": "image43",
+        "objectType": "erpForm",
+        "screenTitle": "Dodací list přijatý",
+        "erpModule": "Sklady / Nákup",
+        "semanticSummary": "Evidence přijatých dodacích listů od dodavatelů včetně položek a šarží.",
+        "businessProcess": "Příjem zboží na sklad a evidence dodávek od dodavatelů.",
+        "importantFields": [
+            "Evidenční číslo dodacího listu",
+            "Dodavatel",
+            "Datum dodání",
+            "Vlastní organizační jednotka",
+            "Kód zboží",
+            "Název zboží",
+            "Množství",
+            "MJ",
+            "Číslo skladu",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Dodací listy přijaté"
+        ],
+        "ocrText": "Dodací list přijatý Evidenční číslo dodacího listu Dodavatel Datum dodání Položky dokladu Kód zboží Název zboží Množství Čárový kód Rozpad položky dokladu dle rozlišovacích atributů",
+        "keywords": [
+            "dodací list",
+            "příjemka",
+            "sklad",
+            "dodavatel",
+            "čárový kód",
+            "příjem zboží"
+        ],
+        "searchText": "Evidence přijatých dodacích listů a příjmu zboží na sklad včetně šarží a čárových kódů."
+    },
+    {
+        "imageId": "image44",
+        "objectType": "erpForm",
+        "screenTitle": "Vlastní výrobky a polotovary",
+        "erpModule": "Výroba",
+        "semanticSummary": "Správa vlastních výrobků a polotovarů včetně technologických a kalkulačních parametrů.",
+        "businessProcess": "Definice výrobků, technologických postupů a schvalování výrobní dokumentace.",
+        "importantFields": [
+            "Kód výrobku",
+            "Identifikátor výrobku",
+            "Číslo výkresu",
+            "Index změny",
+            "Název výrobku",
+            "Technologická dávka",
+            "Skladová položka",
+            "Věcná skupina",
+            "Kalkulační cena skladová",
+            "Vzorec skladové ceny",
+            "Stav dokumentace"
+        ],
+        "actions": [
+            "Struktura výrobku",
+            "Materiálové normy",
+            "Technologický postup",
+            "Materiál na operace",
+            "Obchodní konfigurace",
+            "Kalkulace",
+            "Řízení změn",
+            "Schválení popisu",
+            "Výpočet hmotnosti"
+        ],
+        "ocrText": "Vlastní výrobky a polotovary Kód výrobku Identifikátor výrobku Index změny Technologická dávka Kalkulační cena skladová Stav dokumentace Technologický postup Řízení změn Schválení popisu",
+        "keywords": [
+            "výrobek",
+            "polotovar",
+            "výroba",
+            "technologický postup",
+            "řízení změn",
+            "schválení"
+        ],
+        "searchText": "Správa vlastních výrobků a polotovarů včetně technologických postupů, kalkulací a řízení změn."
+    },
+    {
+        "imageId": "image45",
+        "objectType": "erpForm",
+        "screenTitle": "Číselník operací",
+        "erpModule": "Výroba / Technologie",
+        "semanticSummary": "Evidence výrobních operací a jejich časových a tarifních parametrů.",
+        "businessProcess": "Definice výrobních operací pro technologické postupy.",
+        "importantFields": [
+            "Kód operace",
+            "Druh operace",
+            "Název operace",
+            "Tarifní třída",
+            "Sazba",
+            "MJ sazby",
+            "Kód služby"
+        ],
+        "actions": [
+            "Technologie",
+            "Návody",
+            "Nářadí a přípravky",
+            "Dílčí kroky",
+            "Odvozené operace",
+            "Odvozené náhrady",
+            "Odvozené varianty"
+        ],
+        "ocrText": "Číselník operací Kód operace Druh operace Název operace Tarifní třída Sazba Technologie Návody Nářadí a přípravky",
+        "keywords": [
+            "operace",
+            "výroba",
+            "technologie",
+            "tarifní třída",
+            "výrobní postup"
+        ],
+        "searchText": "Evidence výrobních operací a technologických kroků včetně sazeb a tarifních tříd."
+    },
+    {
+        "imageId": "image46",
+        "objectType": "erpForm",
+        "screenTitle": "Technologie",
+        "erpModule": "Výroba / Technologie",
+        "semanticSummary": "Správa výrobních technologií a přiřazených strojů.",
+        "businessProcess": "Definice technologických pracovišť a vazeb na výrobní zařízení.",
+        "importantFields": [
+            "Identifikátor technologie",
+            "Název technologie",
+            "Druh technologie",
+            "Tarifní třída",
+            "Sazba",
+            "MJ",
+            "Automaticky generovat kapacity",
+            "Identifikátor zařízení",
+            "Priorita stroje"
+        ],
+        "actions": [
+            "K dispozici v OJ",
+            "Typové operace",
+            "Spřažené operace",
+            "Návody",
+            "Přidělené stroje",
+            "Odstávky"
+        ],
+        "ocrText": "Technologie Identifikátor technologie Název technologie Tarifní třída Sazba Automaticky generovat kapacity Přidělené stroje a zařízení Priorita stroje",
+        "keywords": [
+            "technologie",
+            "výroba",
+            "stroje",
+            "kapacity",
+            "pracoviště"
+        ],
+        "searchText": "Správa výrobních technologií a přiřazení strojů pro plánování výrobních kapacit."
+    },
+    {
+        "imageId": "image47",
+        "objectType": "erpForm",
+        "screenTitle": "Členění akce s Ganttovým grafem",
+        "erpModule": "Projektové řízení / Vývoj",
+        "semanticSummary": "Projektové řízení vývoje produktu s členěním úkolů a etap.",
+        "businessProcess": "Řízení projektů, úkolů, kontrolních akcí a odpovědností při vývoji produktu.",
+        "importantFields": [
+            "Zodpovědný subjekt",
+            "Typ akce",
+            "Pořadí",
+            "Projekt",
+            "Úkol",
+            "Etapa akce",
+            "Kontrolní akce"
+        ],
+        "actions": [],
+        "ocrText": "Členění akce s Ganttovým grafem Vývoj nového výrobku Specifikace cílových parametrů Příprava a test vzorku Testování vzorku verze Uvedení výrobku na trh",
+        "keywords": [
+            "projekt",
+            "Gantt",
+            "vývoj produktu",
+            "úkoly",
+            "workflow",
+            "řízení projektu"
+        ],
+        "searchText": "Projektové řízení vývoje nového výrobku s úkoly, etapami, odpovědnostmi a kontrolními akcemi."
+    },
+    {
+        "imageId": "image48",
+        "objectType": "erpForm",
+        "screenTitle": "Kusovník produktu",
+        "erpModule": "Výroba / Kusovníky",
+        "semanticSummary": "Hierarchický kusovník výrobku s materiálovými položkami a polotovary.",
+        "businessProcess": "Správa výrobní struktury produktu a materiálových vazeb.",
+        "importantFields": [
+            "Kód výrobku",
+            "Název produktu",
+            "Druh",
+            "Normativní množství",
+            "MJ",
+            "Skladové množství",
+            "MJ pro normování",
+            "Způsob vyskladnění"
+        ],
+        "actions": [
+            "Struktura výrobku",
+            "Materiálové normy",
+            "Technologický postup",
+            "Nadřízené součásti",
+            "Materiál na operace"
+        ],
+        "ocrText": "Kusovník produktu Kód výrobku Název produktu Druh Normativní množství MJ Skladové množství Materiálové normy Technologický postup",
+        "keywords": [
+            "kusovník",
+            "BOM",
+            "výrobní struktura",
+            "materiál",
+            "polotovar"
+        ],
+        "searchText": "Hierarchický kusovník produktu s materiály, polotovary a normativními množstvími pro výrobu."
+    },
+    {
+        "imageId": "image49",
+        "objectType": "erpForm",
+        "screenTitle": "Materiálové normy",
+        "erpModule": "Výroba / Normy",
+        "semanticSummary": "Definice materiálových norem pro výrobní sestavy.",
+        "businessProcess": "Stanovení spotřeby materiálu ve výrobě.",
+        "importantFields": [
+            "Kód sestavy",
+            "Interní kód sestavy",
+            "Název sestavy",
+            "Pozice",
+            "Kód produktu",
+            "Název produktu",
+            "Normativní množství",
+            "MJ",
+            "Množství pro normování",
+            "Způsob vyskladnění"
+        ],
+        "actions": [],
+        "ocrText": "Materiálové normy Kód sestavy Interní kód sestavy Název sestavy Pozice Kód produktu Název produktu Normativní množství Množství pro normování",
+        "keywords": [
+            "materiálové normy",
+            "spotřeba materiálu",
+            "výroba",
+            "normování"
+        ],
+        "searchText": "Definice materiálových norem a spotřeby materiálu pro výrobní sestavy a produkty."
+    },
+    {
+        "imageId": "image50",
+        "objectType": "erpForm",
+        "screenTitle": "Technologický postup, výkonové normy",
+        "erpModule": "Výroba / Technologie",
+        "semanticSummary": "Definice technologického postupu a výkonových norem výrobních operací.",
+        "businessProcess": "Plánování výrobních operací a normování výrobních časů.",
+        "importantFields": [
+            "Pořadí",
+            "Kód operace",
+            "Název operace",
+            "Čas přípravný",
+            "Čas kusový",
+            "Normativní čas",
+            "Množství pro normování",
+            "Identifikátor technologie",
+            "Název technologie",
+            "Tarifní třída",
+            "Sazba"
+        ],
+        "actions": [],
+        "ocrText": "Technologický postup výkonové normy Kód operace Název operace Čas přípravný Čas kusový Normativní čas Identifikátor technologie Název technologie Tarifní třída",
+        "keywords": [
+            "technologický postup",
+            "výkonové normy",
+            "výrobní operace",
+            "normativní čas",
+            "výroba"
+        ],
+        "searchText": "Definice technologických postupů a výkonových norem výrobních operací včetně časů a sazeb."
+    },
+    {
+        "imageId": "image51",
+        "objectType": "erpForm",
+        "screenTitle": "Reklamační řízení",
+        "erpModule": "CRM / Reklamace",
+        "semanticSummary": "Evidence a řízení reklamací odběratelů a dodavatelů včetně workflow a vyhodnocení.",
+        "businessProcess": "Zpracování reklamací, řízení nápravných opatření a komunikace se zákazníky a dodavateli.",
+        "importantFields": [
+            "Kód reklamačního řízení",
+            "Název reklamačního řízení",
+            "Obchodní partner",
+            "IČO partnera",
+            "Datum zaevidování",
+            "Stav reklamace"
+        ],
+        "actions": [
+            "Připojené informace",
+            "Tvorba odběratelské reklamace",
+            "Odběratelské reklamace",
+            "Řešení odběratelských reklamací",
+            "Tvorba dodavatelské reklamace",
+            "Dodavatelské reklamace",
+            "Řešení dodavatelských reklamací",
+            "Členění akce",
+            "Podřízené akce",
+            "Návaznost akcí",
+            "Realizační tým",
+            "Rozpočet akce",
+            "Doklady",
+            "Vyhodnocení akce",
+            "Požadavky na zdroje",
+            "Workflow",
+            "Tisk"
+        ],
+        "ocrText": "Reklamační řízení Kód reklamačního řízení Název reklamačního řízení Obchodní partner IČO partnera Datum zaevidování Stav reklamace Řešení odběratelských reklamací Řešení dodavatelských reklamací Workflow",
+        "keywords": [
+            "reklamace",
+            "CRM",
+            "dodavatel",
+            "odběratel",
+            "workflow",
+            "řízení reklamací"
+        ],
+        "searchText": "Evidence a workflow reklamací odběratelů a dodavatelů včetně řešení, vyhodnocení a návazných akcí."
+    },
+    {
+        "imageId": "image52",
+        "objectType": "erpForm",
+        "screenTitle": "Dílčí servisovaná zařízení",
+        "erpModule": "Servis / Údržba",
+        "semanticSummary": "Hierarchická evidence dílčích částí servisovaných zařízení.",
+        "businessProcess": "Správa komponent zařízení a jejich servisních vazeb.",
+        "importantFields": [
+            "Název zařízení",
+            "Výrobní číslo",
+            "Je součástí od"
+        ],
+        "actions": [],
+        "ocrText": "Dílčí servisovaná zařízení Název zařízení Výrobní číslo Je součástí od Strojní část systému SHZ Elektro část systému SHZ",
+        "keywords": [
+            "servis",
+            "zařízení",
+            "komponenty",
+            "hierarchie zařízení",
+            "údržba"
+        ],
+        "searchText": "Hierarchická evidence dílčích servisovaných zařízení a komponent výrobních nebo servisních systémů."
+    },
+    {
+        "imageId": "image53",
+        "objectType": "erpForm",
+        "screenTitle": "Měřidla",
+        "erpModule": "Kvalita / Kalibrace",
+        "semanticSummary": "Evidence měřidel, kalibrací a servisních zásahů.",
+        "businessProcess": "Správa měřidel, plánování kalibrací a sledování životnosti.",
+        "importantFields": [
+            "Katalogový kód měřidla",
+            "Katalogový název měřidla",
+            "Kód měřidla",
+            "Název měřidla",
+            "Výrobní číslo",
+            "Evidenční číslo",
+            "Životnost",
+            "Aktuální stav",
+            "Datum pořízení",
+            "Stav měřidla",
+            "Zodpovědná osoba"
+        ],
+        "actions": [
+            "Obrázek",
+            "Přílohy",
+            "Stavy na skladech",
+            "Použití v dokladech",
+            "Kalibrace měřidla",
+            "Tvorba atestu",
+            "Seznam atestů",
+            "Servisní zásahy",
+            "Pracovní výkazy",
+            "Vyřazení nářadí"
+        ],
+        "ocrText": "Měřidla Katalogový kód měřidla Název měřidla Výrobní číslo Evidenční číslo Životnost Aktuální stav Kalibrace měřidla Tvorba atestu",
+        "keywords": [
+            "měřidla",
+            "kalibrace",
+            "atest",
+            "kvalita",
+            "servis",
+            "evidence zařízení"
+        ],
+        "searchText": "Evidence měřidel a kalibrací včetně životnosti, atestů a servisních zásahů."
+    },
+    {
+        "imageId": "image54",
+        "objectType": "erpForm",
+        "screenTitle": "Sklady",
+        "erpModule": "Sklady",
+        "semanticSummary": "Přehled skladů a jejich parametrů pro vyskladňování a prodej.",
+        "businessProcess": "Správa skladových lokalit a metod oceňování zásob.",
+        "importantFields": [
+            "Číslo skladu",
+            "Název skladu",
+            "Metoda vyskladňování",
+            "Typ skladu",
+            "Sklad pro prodej a spotřebu",
+            "Konsignační sklad",
+            "Režim skladu"
+        ],
+        "actions": [],
+        "ocrText": "Sklady Číslo skladu Název skladu Metoda vyskladňování Typ skladu Sklad pro prodej a spotřebu Konsignační sklad",
+        "keywords": [
+            "sklad",
+            "skladová evidence",
+            "vyskladňování",
+            "konsignační sklad"
+        ],
+        "searchText": "Přehled skladů a jejich parametrů včetně metod vyskladňování a typů skladů."
+    },
+    {
+        "imageId": "image55",
+        "objectType": "erpForm",
+        "screenTitle": "Povolené sklady ke zboží",
+        "erpModule": "Sklady / Zboží",
+        "semanticSummary": "Nastavení povolených skladů pro konkrétní zboží.",
+        "businessProcess": "Řízení umístění zboží a dostupnosti skladů pro logistické procesy.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Číslo skladu",
+            "Název skladu",
+            "Metoda vyskladňování",
+            "Sklad pro prodej a spotřebu",
+            "Určení přiřazeného skladu",
+            "Typ skladu"
+        ],
+        "actions": [],
+        "ocrText": "Povolené sklady ke zboží Kód zboží Název zboží Číslo skladu Název skladu Metoda vyskladňování Typ skladu",
+        "keywords": [
+            "sklad",
+            "zboží",
+            "povolené sklady",
+            "logistika"
+        ],
+        "searchText": "Nastavení povolených skladů pro konkrétní zboží a logistické procesy."
+    },
+    {
+        "imageId": "image56",
+        "objectType": "erpForm",
+        "screenTitle": "Řízení skladů",
+        "erpModule": "Sklady",
+        "semanticSummary": "Řízení skladových operací včetně výdeje, příjmu a inventur.",
+        "businessProcess": "Správa skladových pohybů a inventurních procesů.",
+        "importantFields": [
+            "Číslo skladu",
+            "Název skladu",
+            "Metoda vyskladňování",
+            "Sklad pro prodej a spotřebu",
+            "Typ skladu",
+            "Měna",
+            "Zodpovědná osoba"
+        ],
+        "actions": [
+            "Výdej prodejem",
+            "Výdej převodem",
+            "Interní výdej",
+            "Výdej na žádanky",
+            "Částečné storno",
+            "Částečné storno MNJ"
+        ],
+        "ocrText": "Řízení skladů Výdej Příjem Stav zásob Inventury uzávěrky Sumární přehledy Výdej prodejem Výdej převodem Interní výdej",
+        "keywords": [
+            "řízení skladů",
+            "výdej",
+            "příjem",
+            "inventura",
+            "skladové pohyby"
+        ],
+        "searchText": "Řízení skladových operací včetně výdeje, příjmu, inventur a převodů mezi sklady."
+    },
+    {
+        "imageId": "image57",
+        "objectType": "erpForm",
+        "screenTitle": "Sklady",
+        "erpModule": "Sklady",
+        "semanticSummary": "Detailní nastavení skladu včetně skladových pozic a účetních parametrů.",
+        "businessProcess": "Konfigurace skladových lokalit, pozic a účetních pravidel skladu.",
+        "importantFields": [
+            "Číslo skladu",
+            "Název skladu",
+            "Metoda vyskladňování",
+            "Typ skladu",
+            "Sklad pro prodej a spotřebu",
+            "Sklad pro nákup",
+            "Druh skladu",
+            "Účtovat",
+            "Tvorba korekčních výdejek",
+            "Aktivní sklad",
+            "Zodpovědná osoba",
+            "Skladová pozice"
+        ],
+        "actions": [
+            "Sklady pro převod",
+            "Povolené zboží",
+            "Povolené skladové pohyby",
+            "Mezní množství",
+            "Výpočet minima optima",
+            "Změna stavu účtování",
+            "Nastavení tvorby korekcí",
+            "Struktura umístění",
+            "Multivýběr umístění"
+        ],
+        "ocrText": "Sklady Číslo skladu Název skladu Povolené skladové pozice skladů Skladová pozice Aktivní sklad Povolené zboží Povolené skladové pohyby",
+        "keywords": [
+            "sklad",
+            "skladové pozice",
+            "umístění",
+            "logistika",
+            "účtování skladu"
+        ],
+        "searchText": "Detailní konfigurace skladu včetně skladových pozic, povoleného zboží a účetních parametrů."
+    },
+    {
+        "imageId": "image58",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Tvorba skladové zásoby",
+        "erpModule": "WMS / Sklady",
+        "semanticSummary": "Mobilní WMS formulář pro založení skladové zásoby pomocí výrobního čísla a šarže.",
+        "businessProcess": "Příjem a identifikace skladové zásoby ve WMS.",
+        "importantFields": [
+            "Název",
+            "Výrobní číslo",
+            "Šarže"
+        ],
+        "actions": [
+            "Zpět",
+            "Další",
+            "FN"
+        ],
+        "ocrText": "QI WMS Tvorba skladové zásoby Název Výrobní číslo Šarže Další",
+        "keywords": [
+            "WMS",
+            "skladová zásoba",
+            "šarže",
+            "výrobní číslo",
+            "mobilní sklad"
+        ],
+        "searchText": "Mobilní WMS formulář pro tvorbu skladové zásoby podle výrobního čísla a šarže."
+    },
+    {
+        "imageId": "image59",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Zpracování dávky",
+        "erpModule": "WMS / Logistika",
+        "semanticSummary": "Mobilní zpracování dávky skladových položek pomocí čárových kódů.",
+        "businessProcess": "Vychystávání a zpracování skladových dávek ve WMS.",
+        "importantFields": [
+            "Název zboží",
+            "Vstup",
+            "Zbývá",
+            "Načteno",
+            "Požad",
+            "MJ",
+            "Kód zboží",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Uzavřít",
+            "Zpět",
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Zpracování dávky Název zboží Vstup Zbývá Načteno Požad MJ Kód zboží Čárový kód Aktualizace",
+        "keywords": [
+            "WMS",
+            "vychystávání",
+            "čárový kód",
+            "skladová dávka",
+            "logistika"
+        ],
+        "searchText": "Mobilní zpracování skladových dávek a vychystávání zboží pomocí čárových kódů."
+    },
+    {
+        "imageId": "image60",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Seznam dávek",
+        "erpModule": "WMS / Logistika",
+        "semanticSummary": "Seznam skladových dávek a jejich zpracování ve WMS.",
+        "businessProcess": "Řízení logistických dávek a skladových úloh.",
+        "importantFields": [
+            "Zdrojový doklad",
+            "Datum",
+            "Stav",
+            "Obchodní partner",
+            "Název zboží",
+            "Vstup",
+            "Zbývá",
+            "Načteno",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Informace",
+            "Zpět",
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Seznam dávek Zdrojový doklad Datum Stav Obchodní partner Zpracování dávky Název zboží Čárový kód",
+        "keywords": [
+            "WMS",
+            "dávky",
+            "logistika",
+            "sklad",
+            "čárový kód"
+        ],
+        "searchText": "Seznam logistických dávek ve WMS a jejich zpracování pomocí čárových kódů."
+    },
+    {
+        "imageId": "image61",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Uživatelské funkce",
+        "erpModule": "WMS / Integrace",
+        "semanticSummary": "Spouštění externích uživatelských funkcí ve WMS.",
+        "businessProcess": "Integrace externích funkcí a automatizací ve skladových procesech.",
+        "importantFields": [
+            "Název externí funkce",
+            "Popis externí funkce"
+        ],
+        "actions": [
+            "Zpět",
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Uživatelské funkce Název externí funkce Popis externí funkce Tvorba nové části zásilky",
+        "keywords": [
+            "WMS",
+            "externí funkce",
+            "automatizace",
+            "integrace"
+        ],
+        "searchText": "Spouštění externích uživatelských funkcí a automatizací v mobilním WMS."
+    },
+    {
+        "imageId": "image62",
+        "objectType": "erpForm",
+        "screenTitle": "Výběr typu akce",
+        "erpModule": "Workflow / Projektové řízení",
+        "semanticSummary": "Výběr typu workflow nebo podnikové akce.",
+        "businessProcess": "Zakládání a kategorizace podnikových akcí a workflow procesů.",
+        "importantFields": [
+            "Název programové funkce"
+        ],
+        "actions": [],
+        "ocrText": "Výběr typu akce Interní jednání Obchodní případ Úkoly Marketingové akce Servisní zásah Projekty Výrobní zakázky Reklamační řízení Kalibrace měřidla",
+        "keywords": [
+            "workflow",
+            "akce",
+            "projekt",
+            "úkol",
+            "servis",
+            "reklamace"
+        ],
+        "searchText": "Výběr typu podnikové akce nebo workflow procesu pro projekty, úkoly, reklamace a servis."
+    },
+    {
+        "imageId": "image63",
+        "objectType": "erpForm",
+        "screenTitle": "Kopie varianty: Obecné akce",
+        "erpModule": "Workflow / Akce",
+        "semanticSummary": "Kopie a plánování obecné podnikové akce.",
+        "businessProcess": "Správa interních akcí, úkolů a jejich plánování.",
+        "importantFields": [
+            "Název akce",
+            "Druh akce",
+            "Datum zaevidování",
+            "Zodpovědná osoba",
+            "Zadavatel",
+            "Obchodní partner",
+            "Stav akce",
+            "Kód akce",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení"
+        ],
+        "actions": [
+            "Poznámky",
+            "Přílohy",
+            "Elektronické zprávy",
+            "Souhrn informací",
+            "Členění akce",
+            "Podřízené akce",
+            "Doklady",
+            "Tvorba kopie",
+            "Změna typu akce",
+            "Osoba",
+            "Tisk"
+        ],
+        "ocrText": "Kopie varianty Obecné akce Název akce Druh akce Stav akce Plánovaný čas zahájení Plánovaný čas ukončení Tvorba kopie",
+        "keywords": [
+            "akce",
+            "workflow",
+            "kopie akce",
+            "úkol",
+            "plánování"
+        ],
+        "searchText": "Správa a kopírování obecných akcí a workflow úkolů včetně plánování a návazností."
+    },
+    {
+        "imageId": "image64",
+        "objectType": "erpForm",
+        "screenTitle": "Členění akce s Ganttovým grafem",
+        "erpModule": "Projektové řízení",
+        "semanticSummary": "Projektové plánování akcí a úkolů pomocí Ganttova grafu.",
+        "businessProcess": "Řízení projektů, etap, úkolů a harmonogramů.",
+        "importantFields": [
+            "Zodpovědný subjekt",
+            "Typ akce",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení"
+        ],
+        "actions": [
+            "Detail akce",
+            "Tvorba nové akce",
+            "Související akce",
+            "Přečíslovat pořadí",
+            "Nahoru",
+            "Dolů",
+            "Výměna ve struktuře",
+            "Výmaz ze struktury",
+            "Další operace",
+            "Termíny akce",
+            "Vytížení graficky",
+            "Připojené informace",
+            "Souhrnné přehledy",
+            "Podřízené akce",
+            "Doklady",
+            "Vyhodnocení akce",
+            "Požadavky na zdroje",
+            "Potřebné statky",
+            "Vstupy výstupy"
+        ],
+        "ocrText": "Členění akce s Ganttovým grafem Projekt Úkol Etapa akce Kontrolní akce Plánovaný čas zahájení Plánovaný čas ukončení",
+        "keywords": [
+            "Gantt",
+            "projekt",
+            "harmonogram",
+            "workflow",
+            "úkoly"
+        ],
+        "searchText": "Projektové plánování a řízení úkolů pomocí Ganttova grafu a workflow akcí."
+    },
+    {
+        "imageId": "image65",
+        "objectType": "erpForm",
+        "screenTitle": "Kopírování akce - nastavení",
+        "erpModule": "Workflow / Projektové řízení",
+        "semanticSummary": "Nastavení parametrů kopírování podnikové akce.",
+        "businessProcess": "Duplikace projektových akcí a workflow struktur.",
+        "importantFields": [
+            "Název akce",
+            "Plánovaný čas zahájení",
+            "Časový posun",
+            "Účastnická místa",
+            "Obsazení účastníky",
+            "Požadavky na profese",
+            "Požadavky na technologie",
+            "Požadavky na materiál"
+        ],
+        "actions": [
+            "Kopírovat",
+            "Storno"
+        ],
+        "ocrText": "Kopírování akce nastavení Název akce Plánovaný čas zahájení Požadavky na technologie Požadavky na materiál Kopírovat",
+        "keywords": [
+            "kopírování akce",
+            "workflow",
+            "projekt",
+            "šablona"
+        ],
+        "searchText": "Nastavení kopírování projektových akcí včetně zdrojů, účastníků a požadavků."
+    },
+    {
+        "imageId": "image66",
+        "objectType": "erpForm",
+        "screenTitle": "Úkol",
+        "erpModule": "Workflow / Schvalování",
+        "semanticSummary": "Detail workflow úkolu pro schvalování poptávky.",
+        "businessProcess": "Řízení a schvalování podnikových úkolů a workflow procesů.",
+        "importantFields": [
+            "Název úkolu",
+            "Druh úkolu",
+            "Datum zaevidování",
+            "Realizátor",
+            "Zadavatel",
+            "Stav plnění úkolu",
+            "Kód úkolu",
+            "Plánovaný čas zahájení",
+            "Plnění úkolu v procentech",
+            "Kód nadřízené akce"
+        ],
+        "actions": [
+            "Připojené informace",
+            "Změna typu akce",
+            "Související akce",
+            "Mohou realizovat",
+            "Kapacity plán",
+            "Požadavky na zdroje",
+            "Výkazy činností",
+            "Kontroly úkolů",
+            "Vstupy výstupy",
+            "Schválit",
+            "Zamítnout"
+        ],
+        "ocrText": "Úkol Schválení poptávky přijaté kalkulace Stav plnění úkolu Připraveno Schválit Zamítnout",
+        "keywords": [
+            "workflow",
+            "úkol",
+            "schválení",
+            "poptávka",
+            "workflow úkol"
+        ],
+        "searchText": "Workflow úkol pro schvalování podnikových procesů včetně stavů, realizátorů a schvalovacích akcí."
+    },
+    {
+        "imageId": "image67",
+        "objectType": "erpForm",
+        "screenTitle": "Úkoly vydané",
+        "erpModule": "Workflow / Úkoly",
+        "semanticSummary": "Evidence a správa vydaných úkolů a jejich realizace.",
+        "businessProcess": "Řízení úkolů, termínů a odpovědností.",
+        "importantFields": [
+            "Název úkolu",
+            "Druh úkolu",
+            "Realizátor úkolu",
+            "Datum zaevidování",
+            "Stav plnění úkolu",
+            "Kód úkolu",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení",
+            "Obchodní partner",
+            "Kód nadřízené akce"
+        ],
+        "actions": [],
+        "ocrText": "Úkoly vydané Název úkolu Realizátor úkolu Stav plnění úkolu Připravuje se Plánovaný čas zahájení Připomenutí",
+        "keywords": [
+            "úkol",
+            "workflow",
+            "řízení úkolů",
+            "termíny",
+            "odpovědnost"
+        ],
+        "searchText": "Evidence vydaných úkolů s termíny, realizátory a stavem plnění workflow procesů."
+    },
+    {
+        "imageId": "image68",
+        "objectType": "erpForm",
+        "screenTitle": "Organizační kalendář",
+        "erpModule": "Workflow / Kalendář",
+        "semanticSummary": "Kalendář plánovaných úkolů a aktivit podle osob a zdrojů.",
+        "businessProcess": "Plánování kapacit, termínů a pracovních aktivit.",
+        "importantFields": [
+            "Skupina zdrojů",
+            "Osoby",
+            "Datum",
+            "Čas",
+            "Událost"
+        ],
+        "actions": [],
+        "ocrText": "Organizační kalendář Skupina zdrojů Osoby Kontrola zda je projekt výstavby připraven k předání",
+        "keywords": [
+            "kalendář",
+            "plánování",
+            "zdroje",
+            "úkoly",
+            "workflow"
+        ],
+        "searchText": "Organizační kalendář pro plánování úkolů, zdrojů a pracovních aktivit."
+    },
+    {
+        "imageId": "image69",
+        "objectType": "erpForm",
+        "screenTitle": "Servisní zásahy",
+        "erpModule": "Servis / Údržba",
+        "semanticSummary": "Evidence a plánování servisních zásahů a pravidelné údržby zařízení.",
+        "businessProcess": "Řízení servisních aktivit, odstávek a údržby zařízení.",
+        "importantFields": [
+            "Název servisního zásahu",
+            "Druh servisního zásahu",
+            "Datum zaevidování",
+            "Zodpovědná osoba",
+            "Zadavatel",
+            "Stav akce",
+            "Kód servisního zásahu",
+            "Plánovaný čas zahájení",
+            "Identifikátor zařízení",
+            "Výrobní číslo",
+            "Typ odstávky"
+        ],
+        "actions": [
+            "Připojené informace",
+            "Účastníci",
+            "Členění akce",
+            "Podřízené akce",
+            "Doklady",
+            "Vyhodnocení akce",
+            "Požadavky na zdroje",
+            "Potřebné statky",
+            "Výkazy činností",
+            "Řešené položky",
+            "Detaily údajů",
+            "Odstávky",
+            "Přeplánování zásahů",
+            "Výměna zařízení",
+            "Workflow",
+            "Tisk"
+        ],
+        "ocrText": "Servisní zásahy Pravidelný servis automobilu Typ servisního zásahu Předepsaná údržba Plánovaný čas zahájení Identifikátor zařízení Výrobní číslo Workflow",
+        "keywords": [
+            "servis",
+            "údržba",
+            "servisní zásah",
+            "odstávka",
+            "zařízení"
+        ],
+        "searchText": "Evidence servisních zásahů a pravidelné údržby zařízení včetně workflow a plánování."
+    },
+    {
+        "imageId": "image70",
+        "objectType": "erpForm",
+        "screenTitle": "Obchodní případy",
+        "erpModule": "CRM / Obchod",
+        "semanticSummary": "Evidence obchodních případů a obchodních příležitostí.",
+        "businessProcess": "Řízení obchodních příležitostí, kontaktů a obchodních aktivit.",
+        "importantFields": [
+            "Kód obchodního případu",
+            "Název obchodního případu",
+            "Druh kontaktu",
+            "IČO",
+            "Obchodní partner",
+            "Fáze obchodního případu",
+            "Stav obchodního případu",
+            "Předpokládaná hodnota",
+            "Předpokládaná úspěšnost",
+            "Zodpovědná osoba",
+            "Datum zaevidování"
+        ],
+        "actions": [
+            "Poznámky",
+            "Přílohy",
+            "Elektronické zprávy",
+            "Souhrn informací",
+            "Konkurence",
+            "Hodnocení",
+            "Členění akce",
+            "Podřízené akce",
+            "Návaznost akcí",
+            "Rozpočet akce",
+            "Doklady",
+            "Vyhodnocení akce",
+            "Požadavky na zdroje",
+            "Potřebné statky"
+        ],
+        "ocrText": "Obchodní případy Název obchodního případu Druh kontaktu Obchodní partner Fáze obchodního případu Stav obchodního případu Předpokládaná hodnota",
+        "keywords": [
+            "CRM",
+            "obchodní případ",
+            "příležitost",
+            "obchod",
+            "pipeline",
+            "partner"
+        ],
+        "searchText": "Evidence obchodních případů a obchodních příležitostí včetně pipeline, hodnoty a obchodních aktivit."
+    },
+    {
+        "imageId": "image71",
+        "objectType": "erpForm",
+        "screenTitle": "Znalostní báze",
+        "erpModule": "Knowledge Management",
+        "semanticSummary": "Evidence znalostí a dokumentace k ERP formulářům a procesům.",
+        "businessProcess": "Správa interní dokumentace, znalostí a metodik.",
+        "importantFields": [
+            "Číslo",
+            "Znalost",
+            "Řešená problematika",
+            "Popis řešení",
+            "Text odkazu",
+            "Cíl odkazu",
+            "Typ odkazu",
+            "Název spouštěného formuláře"
+        ],
+        "actions": [
+            "OK",
+            "Storno",
+            "Načíst ze vzoru",
+            "Uložit jako vzor"
+        ],
+        "ocrText": "Znalostní báze Znalost Řešená problematika Správa dokumentů Popis řešení Definice odkazu Typ odkazu Formulář Soubor WWW stránka Nápověda Název spouštěného formuláře Obchodní případy",
+        "keywords": [
+            "znalostní báze",
+            "dokumentace",
+            "knowledge management",
+            "nápověda",
+            "ERP metodika"
+        ],
+        "searchText": "Správa znalostní báze a interní dokumentace ERP systému včetně odkazů na formuláře a procesy."
+    },
+    {
+        "imageId": "image72",
+        "objectType": "erpForm",
+        "screenTitle": "Metodika použití formuláře - čtení",
+        "erpModule": "Knowledge Management",
+        "semanticSummary": "Zobrazení metodiky a návodu pro použití ERP formuláře.",
+        "businessProcess": "Poskytování uživatelské dokumentace a metodických postupů.",
+        "importantFields": [
+            "Číslo",
+            "Znalost",
+            "Řešená problematika",
+            "Popis řešení",
+            "Poznámka"
+        ],
+        "actions": [],
+        "ocrText": "Metodika použití formuláře čtení Obchodní případy Řešená problematika Popis formuláře obchodních případů Obsah Druh kontaktu Fáze obchodního případu Konkurence",
+        "keywords": [
+            "metodika",
+            "návod",
+            "knowledge base",
+            "obchodní případy",
+            "uživatelská dokumentace"
+        ],
+        "searchText": "Metodika použití ERP formuláře s popisem obchodních případů a procesních pravidel."
+    },
+    {
+        "imageId": "image73",
+        "objectType": "erpForm",
+        "screenTitle": "Plánovací kalendáře",
+        "erpModule": "Výroba / Plánování",
+        "semanticSummary": "Definice pracovních kalendářů a směn pro plánování výroby.",
+        "businessProcess": "Plánování pracovních směn, kapacit a výrobních zdrojů.",
+        "importantFields": [
+            "Typ kalendáře",
+            "Název typu kalendáře",
+            "Týdenní fond",
+            "Druh kalendáře",
+            "Respektovat svátky",
+            "Datum začátku",
+            "Vygenerováno do",
+            "Denní fond pracovní doby",
+            "Začátek pracovní doby",
+            "Den v týdnu",
+            "Typ směny"
+        ],
+        "actions": [
+            "Generování kalendářů",
+            "Nový kalendář",
+            "Kopie kalendáře",
+            "Použití kalendáře",
+            "Dny",
+            "Definice směn",
+            "Kopie časového plánu"
+        ],
+        "ocrText": "Plánovací kalendáře Typ kalendáře Týdenní fond Denní fond pracovní doby Začátek pracovní doby Typ směny Generování kalendářů Definice směn",
+        "keywords": [
+            "plánovací kalendář",
+            "směny",
+            "kapacity",
+            "výroba",
+            "pracovní doba"
+        ],
+        "searchText": "Definice plánovacích kalendářů a směn pro výrobní kapacity a pracovní dobu."
+    },
+    {
+        "imageId": "image74",
+        "objectType": "erpForm",
+        "screenTitle": "Plán využití výrobního statku",
+        "erpModule": "Výroba / Kapacity",
+        "semanticSummary": "Přehled plánovaného využití výrobního zařízení a kapacit.",
+        "businessProcess": "Plánování kapacit strojů a výrobních zdrojů.",
+        "importantFields": [
+            "Datum",
+            "Kapacita dle kalendáře",
+            "Kapacita skutečná",
+            "Kapacita požadovaná",
+            "Den v týdnu",
+            "Začátek pracovní doby",
+            "Konec pracovní doby",
+            "Název akce",
+            "Spotřeba"
+        ],
+        "actions": [],
+        "ocrText": "Plán využití výrobního statku Kapacita dle kalendáře Kapacita skutečná Kapacita požadovaná Rozpis akcí",
+        "keywords": [
+            "kapacity",
+            "výrobní statek",
+            "plánování výroby",
+            "stroj",
+            "vytížení"
+        ],
+        "searchText": "Přehled plánovaného využití výrobních zařízení a kapacit podle kalendáře a akcí."
+    },
+    {
+        "imageId": "image75",
+        "objectType": "erpForm",
+        "screenTitle": "Tarifní třída - sazby (výroba)",
+        "erpModule": "Výroba / Kalkulace",
+        "semanticSummary": "Správa tarifních tříd a sazeb výrobních operací.",
+        "businessProcess": "Nastavení výrobních sazeb pro kalkulace a výkony.",
+        "importantFields": [
+            "Tarifní třída",
+            "Název tarifní třídy",
+            "Jednotka tarifu",
+            "Platnost od",
+            "Platnost do",
+            "Sazba"
+        ],
+        "actions": [],
+        "ocrText": "Tarifní třída sazby výroba Tarifní třída Název tarifní třídy Jednotka tarifu Platnost od Platnost do Sazba",
+        "keywords": [
+            "tarifní třída",
+            "výroba",
+            "sazba",
+            "kalkulace",
+            "náklady"
+        ],
+        "searchText": "Správa tarifních tříd a výrobních sazeb pro kalkulace výrobních operací."
+    },
+    {
+        "imageId": "image76",
+        "objectType": "erpForm",
+        "screenTitle": "Podtypy a řady neúčetního dokladu",
+        "erpModule": "Workflow / Dokumenty",
+        "semanticSummary": "Konfigurace typů dokladů a jejich zapojení do workflow procesů.",
+        "businessProcess": "Nastavení schvalovacích procesů a workflow pro neúčetní doklady.",
+        "importantFields": [
+            "Řada dokladu",
+            "Zkratka dokladu",
+            "Podléhá schvalování",
+            "Aktivní řada",
+            "Interní doklad",
+            "Organizační jednotka",
+            "Název procesu"
+        ],
+        "actions": [
+            "Zapojení v procesech"
+        ],
+        "ocrText": "Podtypy a řady neúčetního dokladu Zapojení dokladu v procesech Schválení přijaté poptávky Schválení poptávky přijaté kalkulace",
+        "keywords": [
+            "workflow",
+            "doklady",
+            "schvalování",
+            "procesy",
+            "poptávka"
+        ],
+        "searchText": "Konfigurace neúčetních dokladů a jejich zapojení do schvalovacích workflow procesů."
+    },
+    {
+        "imageId": "image78",
+        "objectType": "erpForm",
+        "screenTitle": "Reklamace od odběratele",
+        "erpModule": "CRM / Reklamace",
+        "semanticSummary": "Evidence reklamace odběratele včetně položek a způsobu řešení.",
+        "businessProcess": "Zpracování zákaznických reklamací a vratek zboží.",
+        "importantFields": [
+            "Číslo reklamace",
+            "Kód reklamačního řízení",
+            "Odběratel",
+            "Datum zaevidování",
+            "Datum převzetí",
+            "Předpokládané datum vyřešení",
+            "Kód zboží",
+            "Název zboží",
+            "Důvod reklamace",
+            "Typ reklamace",
+            "Způsob řešení",
+            "Množství",
+            "Cena za jednotku"
+        ],
+        "actions": [
+            "Připojit dodavatelskou reklamaci",
+            "Reklamované doklady",
+            "Položky dokladu",
+            "Řešení odběratelské reklamace",
+            "Tisk"
+        ],
+        "ocrText": "Reklamace od odběratele Číslo reklamace Odběratel Datum převzetí Položky reklamace Důvod reklamace Typ reklamace Způsob řešení",
+        "keywords": [
+            "reklamace",
+            "odběratel",
+            "vratka",
+            "CRM",
+            "řešení reklamace"
+        ],
+        "searchText": "Evidence zákaznických reklamací včetně položek, důvodů reklamace a způsobu řešení."
+    },
+    {
+        "imageId": "image79",
+        "objectType": "erpForm",
+        "screenTitle": "Položky hlášení neshod",
+        "erpModule": "Kvalita / Neshody",
+        "semanticSummary": "Evidence neshodných výrobků, operací a materiálů.",
+        "businessProcess": "Řízení kvality a zpracování neshod ve výrobě.",
+        "importantFields": [
+            "Kód neshody",
+            "Název neshody",
+            "Neshodné množství",
+            "Neshodný produkt",
+            "Šarže",
+            "Čárový kód",
+            "Neshodná operace",
+            "Kód operace",
+            "Neshodný materiál",
+            "Kalkulační cena neshody",
+            "Zpracování"
+        ],
+        "actions": [
+            "Detail zboží",
+            "Vlastní výrobky",
+            "Materiál polotovary",
+            "Výrobní příkaz",
+            "Žádanka na materiál",
+            "Výpočet kalkulace",
+            "Kalkulace neshody",
+            "Přílohy"
+        ],
+        "ocrText": "Položky hlášení neshod Vadný výrobek skrytá vada materiálu Neshodné množství Neshodný produkt Neshodná operace Neshodný materiál Kalkulační cena neshody",
+        "keywords": [
+            "neshoda",
+            "kvalita",
+            "vadný výrobek",
+            "výroba",
+            "reklamace",
+            "kontrola kvality"
+        ],
+        "searchText": "Evidence neshodných výrobků a materiálů včetně kalkulace nákladů neshody a vazeb na výrobu."
+    },
+    {
+        "imageId": "image80",
+        "objectType": "erpForm",
+        "screenTitle": "Typy dokladů",
+        "erpModule": "Kvalita / Dokumentace",
+        "semanticSummary": "Definice typů měřicích protokolů a jejich parametrů.",
+        "businessProcess": "Konfigurace dokumentů kvality a měřicích protokolů.",
+        "importantFields": [
+            "Typ dokladu",
+            "Zkratka dokladu",
+            "Předkontovat",
+            "Účtovat doklad",
+            "Způsob číslování",
+            "Kontrola akcí",
+            "Řada dokladu",
+            "Název veličiny",
+            "Rozsah od",
+            "Rozsah do",
+            "Optimální hodnota",
+            "Kritická veličina"
+        ],
+        "actions": [
+            "Podtypy a řady",
+            "Patří do skupin",
+            "Protokoly",
+            "Celocíselné MJ",
+            "Zapojení v procesech",
+            "Veličiny"
+        ],
+        "ocrText": "Typy dokladů Měřicí protokoly Dotazníky Podtypy a řady Veličiny pro řadu měřicího protokolu Kritická veličina",
+        "keywords": [
+            "měřicí protokol",
+            "kvalita",
+            "doklady",
+            "veličiny",
+            "kontrola kvality"
+        ],
+        "searchText": "Definice typů měřicích protokolů a veličin pro kontrolu kvality a laboratorní měření."
+    },
+    {
+        "imageId": "image81",
+        "objectType": "erpForm",
+        "screenTitle": "Výkaz činností",
+        "erpModule": "Workflow / Výkazy práce",
+        "semanticSummary": "Evidence vykázaných činností a odpracovaného času.",
+        "businessProcess": "Vykazování práce, školení a projektových aktivit.",
+        "importantFields": [
+            "Evidenční číslo dokladu",
+            "Řada podtyp",
+            "Obchodní partner",
+            "Datum provedení",
+            "Realizátor",
+            "Kód činnosti",
+            "Název činnosti",
+            "Výkon v MJ",
+            "Název akce"
+        ],
+        "actions": [],
+        "ocrText": "Výkaz činností Datum provedení Realizátor Kód činnosti Název činnosti Výkon v eMJ Název akce",
+        "keywords": [
+            "výkaz práce",
+            "činnosti",
+            "timesheet",
+            "projekt",
+            "vykazování"
+        ],
+        "searchText": "Evidence vykázaných činností a odpracovaného času pro projekty a workflow akce."
+    },
+    {
+        "imageId": "image82",
+        "objectType": "erpForm",
+        "screenTitle": "Podtypy a řady neúčetního dokladu",
+        "erpModule": "Výroba / Zakázky",
+        "semanticSummary": "Konfigurace řad výrobních zakázek a pravidel jejich ukončování.",
+        "businessProcess": "Nastavení výrobních dokladů a automatizace skladových dokladů.",
+        "importantFields": [
+            "Řada dokladu",
+            "Zkratka dokladu",
+            "Aktivní řada",
+            "Organizační jednotka",
+            "Nastavení dokladové řady",
+            "Způsob ukončování mzdového listu",
+            "Množství pro ukončení mzdového listu"
+        ],
+        "actions": [],
+        "ocrText": "Podtypy a řady neúčetního dokladu Výrobní zakázky Automatická tvorba skladových dokladů",
+        "keywords": [
+            "výrobní zakázka",
+            "dokladová řada",
+            "výroba",
+            "mzdový list"
+        ],
+        "searchText": "Konfigurace řad výrobních zakázek a pravidel ukončování výrobních dokladů."
+    },
+    {
+        "imageId": "image83",
+        "objectType": "erpForm",
+        "screenTitle": "Vlastní výrobky a polotovary - Přílohy",
+        "erpModule": "Výroba / Dokumentace",
+        "semanticSummary": "Správa příloh a CAD dokumentace k výrobkům.",
+        "businessProcess": "Evidence technické dokumentace a souborových příloh výrobků.",
+        "importantFields": [
+            "Název přílohy",
+            "Druh přílohy",
+            "Název druhu",
+            "Typ přílohy",
+            "Skupina",
+            "Kód přílohy",
+            "Zodpovědná osoba",
+            "Datum vytvoření",
+            "Cesta k souboru"
+        ],
+        "actions": [
+            "Zobrazit"
+        ],
+        "ocrText": "Přílohy Název přílohy Druh přílohy DocCad Typ přílohy Odkaz na soubor Cesta k souboru Zobrazit",
+        "keywords": [
+            "přílohy",
+            "CAD",
+            "dokumentace",
+            "výrobek",
+            "soubor"
+        ],
+        "searchText": "Správa příloh a CAD dokumentace k výrobkům včetně odkazů na soubory."
+    },
+    {
+        "imageId": "image84",
+        "objectType": "erpForm",
+        "screenTitle": "Rozvozové trasy",
+        "erpModule": "Logistika / Doprava",
+        "semanticSummary": "Plánování rozvozových tras a odběratelů.",
+        "businessProcess": "Řízení distribuce a plánování rozvozů.",
+        "importantFields": [
+            "Číslo rozvozové trasy",
+            "Název rozvozové trasy",
+            "Plánovaný den rozvozu",
+            "Plánovaný čas zahájení rozvozu",
+            "Název dopravního zařízení",
+            "Řidič",
+            "Odběratel",
+            "Identifikace odběratele",
+            "Den dodání",
+            "Pořadí rozvozu",
+            "Obec",
+            "Ulice"
+        ],
+        "actions": [],
+        "ocrText": "Rozvozové trasy Název rozvozové trasy Plánovaný den rozvozu Odběratel Den dodání Pořadí rozvozu",
+        "keywords": [
+            "rozvoz",
+            "logistika",
+            "trasy",
+            "doprava",
+            "odběratel"
+        ],
+        "searchText": "Plánování rozvozových tras a odběratelů pro logistiku a distribuci zboží."
+    },
+    {
+        "imageId": "image85",
+        "objectType": "erpForm",
+        "screenTitle": "Jednání s partnery",
+        "erpModule": "CRM / Jednání",
+        "semanticSummary": "Evidence obchodních jednání a účastníků.",
+        "businessProcess": "Řízení schůzek, obchodních jednání a komunikace s partnery.",
+        "importantFields": [
+            "Téma jednání",
+            "Název druhu jednání",
+            "Datum zaevidování",
+            "Zodpovědná osoba",
+            "Zadavatel",
+            "Obchodní partner",
+            "Stav akce",
+            "Identifikace jednání",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení",
+            "Účastník",
+            "Čas reakce účastníka"
+        ],
+        "actions": [
+            "Poznámky",
+            "Přílohy",
+            "Elektronické zprávy",
+            "Souhrn informací",
+            "Účastníci",
+            "Související úkoly",
+            "Podřízené úkoly"
+        ],
+        "ocrText": "Jednání s partnery Téma jednání Datum zaevidování Účastníci akce Potvrzení účastníkem",
+        "keywords": [
+            "jednání",
+            "CRM",
+            "schůzka",
+            "partner",
+            "účastníci"
+        ],
+        "searchText": "Evidence obchodních jednání a účastníků včetně plánování a potvrzení účasti."
+    },
+    {
+        "imageId": "image86",
+        "objectType": "erpForm",
+        "screenTitle": "Kontrolní akce",
+        "erpModule": "Kvalita / Kontrola",
+        "semanticSummary": "Evidence kontrolních akcí a měřicích protokolů.",
+        "businessProcess": "Řízení kontrol kvality a vyhodnocení měření.",
+        "importantFields": [
+            "Kód kontrolní akce",
+            "Název kontrolní akce",
+            "Plánovaný čas zahájení",
+            "Zodpovědná osoba",
+            "Výsledek měření",
+            "Název kontrolované akce",
+            "Název zboží",
+            "Evidenční číslo dotazníku",
+            "Kontrolované množství",
+            "Vyhovění procent"
+        ],
+        "actions": [
+            "Připojené informace",
+            "Tisk"
+        ],
+        "ocrText": "Kontrolní akce Měřicí protokol kontrolní akce Výsledek měření Nevyhověl Vyhovění procent",
+        "keywords": [
+            "kontrola kvality",
+            "měřicí protokol",
+            "kontrolní akce",
+            "výroba",
+            "kvalita"
+        ],
+        "searchText": "Evidence kontrolních akcí a měřicích protokolů pro vyhodnocení kvality výroby."
+    },
+    {
+        "imageId": "image87",
+        "objectType": "erpForm",
+        "screenTitle": "Výrobní zakázka",
+        "erpModule": "Výroba",
+        "semanticSummary": "Správa výrobních zakázek a navázaných výrobních příkazů.",
+        "businessProcess": "Řízení výroby, plánování operací a sledování výrobních zakázek.",
+        "importantFields": [
+            "Evidenční číslo zakázky",
+            "Stav výrobní zakázky",
+            "Kód obchodního partnera",
+            "Odběratel",
+            "Datum vytvoření",
+            "Datum dodání",
+            "Priorita výrobní zakázky",
+            "Výrobní příkaz",
+            "Kód sestavy",
+            "Název sestavy",
+            "Množství výrobků"
+        ],
+        "actions": [
+            "Tvorba výrobního příkazu",
+            "Výrobní příkazy",
+            "Žádanky na materiál",
+            "Žádanky na nářadí",
+            "Operace",
+            "Materiál na operace",
+            "Řízení akcí",
+            "Požadavky na zdroje",
+            "Složení statků",
+            "Kalkulace",
+            "Vyhodnocení nákladů",
+            "Plánování výroby"
+        ],
+        "ocrText": "Výrobní zakázka Stav výrobní zakázky Výrobní příkazy přiřazené k položce zakázky Operace Kalkulace Plánování výroby",
+        "keywords": [
+            "výrobní zakázka",
+            "výrobní příkaz",
+            "výroba",
+            "operace",
+            "plánování"
+        ],
+        "searchText": "Správa výrobních zakázek a výrobních příkazů včetně operací, kalkulací a plánování výroby."
+    },
+    {
+        "imageId": "image88",
+        "objectType": "erpForm",
+        "screenTitle": "Zakázka položka - operace",
+        "erpModule": "Výroba / Operace",
+        "semanticSummary": "Detail výrobních operací přiřazených k položce zakázky.",
+        "businessProcess": "Sledování výrobních operací, časů a nákladů.",
+        "importantFields": [
+            "Evidenční číslo zakázky",
+            "Stav výrobní zakázky",
+            "Výrobní příkaz",
+            "Kód sestavy",
+            "Název sestavy",
+            "Pořadí",
+            "Mzdový lístek",
+            "Druh operace",
+            "Název operace",
+            "Čas kusový",
+            "Tarifní třída",
+            "Sazba",
+            "Čas celkem",
+            "Cena celkem"
+        ],
+        "actions": [],
+        "ocrText": "Zakázka položka operace Mzdový lístek Druh operace Název operace Tarifní třída Sazba Cena celkem",
+        "keywords": [
+            "výrobní operace",
+            "zakázka",
+            "výroba",
+            "náklady",
+            "čas operace"
+        ],
+        "searchText": "Detail výrobních operací zakázky včetně časů, sazeb a nákladů operací."
+    },
+    {
+        "imageId": "image89",
+        "objectType": "erpForm",
+        "screenTitle": "Konfigurace výroby",
+        "erpModule": "Výroba / Konfigurace",
+        "semanticSummary": "Globální konfigurace pravidel vykazování a řízení výroby.",
+        "businessProcess": "Nastavení výrobních procesů, vykazování práce a skladových dokladů.",
+        "importantFields": [
+            "Způsob vykazování operace",
+            "Kontrola vykázaných hodnot",
+            "Metoda výpočtu termínů",
+            "MJ pro kapacity a vykazování",
+            "Automatická tvorba skladových dokladů",
+            "Stav zpracování pracovního výkazu",
+            "Způsob ukončování mzdového listu"
+        ],
+        "actions": [],
+        "ocrText": "Konfigurace výroby Způsob vykazování operace Kontrola vykázaných hodnot Automatická tvorba skladových dokladů",
+        "keywords": [
+            "konfigurace výroby",
+            "vykazování",
+            "výroba",
+            "pracovní výkazy",
+            "skladové doklady"
+        ],
+        "searchText": "Konfigurace výrobních procesů a pravidel vykazování práce, operací a skladových dokladů."
+    },
+    {
+        "imageId": "image90",
+        "objectType": "erpForm",
+        "screenTitle": "Vícenásobně použitelné procesy",
+        "erpModule": "Workflow / Procesy",
+        "semanticSummary": "Definice opakovaně použitelných workflow procesů a procesních diagramů.",
+        "businessProcess": "Modelování a automatizace podnikových workflow procesů.",
+        "importantFields": [
+            "Kód procesu",
+            "Název procesu",
+            "Typ procesu",
+            "Typ generované akce",
+            "Druh generované akce",
+            "Stav generované akce",
+            "Zadavatel generované akce",
+            "Procesní diagram"
+        ],
+        "actions": [
+            "Členění procesu",
+            "Procesní diagram"
+        ],
+        "ocrText": "Vícenásobně použitelné procesy Schválení přijaté poptávky Procesní diagram Typ generované akce Workflow",
+        "keywords": [
+            "workflow",
+            "proces",
+            "procesní diagram",
+            "automatizace",
+            "schvalování"
+        ],
+        "searchText": "Definice a modelování opakovaně použitelných workflow procesů a procesních diagramů."
+    },
+    {
+        "imageId": "image91",
+        "objectType": "erpForm",
+        "screenTitle": "EXTRUDO, Denní rozvozy - plán",
+        "erpModule": "Logistika / Doprava",
+        "semanticSummary": "Denní plán rozvozových tras a zákaznických objednávek.",
+        "businessProcess": "Plánování distribuce a rozvozů zákazníkům.",
+        "importantFields": [
+            "Datum rozvozu",
+            "Číslo rozvozové trasy",
+            "Název rozvozové trasy",
+            "Název dopravního zařízení",
+            "Registrační značka",
+            "Řidič",
+            "Čas zahájení",
+            "Čas ukončení",
+            "Evidenční číslo objednávky",
+            "Hmotnost celkem",
+            "Příjemce",
+            "Místo dodání",
+            "PSČ příjemce"
+        ],
+        "actions": [],
+        "ocrText": "EXTRUDO Denní rozvozy plán Datum rozvozu Číslo rozvozové trasy Název rozvozové trasy Evidenční číslo objednávky Hmotnost celkem Příjemce Místo dodání",
+        "keywords": [
+            "rozvozy",
+            "logistika",
+            "doprava",
+            "trasy",
+            "objednávky",
+            "distribuce"
+        ],
+        "searchText": "Denní plán rozvozů a zákaznických objednávek včetně tras, řidičů a míst dodání."
+    },
+    {
+        "imageId": "image92",
+        "objectType": "erpForm",
+        "screenTitle": "Globální konfigurace",
+        "erpModule": "Systém / Konfigurace",
+        "semanticSummary": "Globální nastavení ERP systému včetně účetních dimenzí a měn.",
+        "businessProcess": "Administrace systémových parametrů ERP.",
+        "importantFields": [
+            "Počet desetinných míst",
+            "Způsob zadávání cen",
+            "Zaokrouhlování prodejní ceny",
+            "Typ zaokrouhlení DPH",
+            "Účetní měna systému",
+            "Podrobné sledování",
+            "Použité účetní dimenze",
+            "Plánovací kalendář"
+        ],
+        "actions": [],
+        "ocrText": "Globální konfigurace Počet desetinných míst Zaokrouhlování DPH Účetní měna systému Použité účetní dimenze Akce Hospodářské středisko Kalkulační jednice Zdroj",
+        "keywords": [
+            "globální konfigurace",
+            "ERP nastavení",
+            "účetní dimenze",
+            "měna",
+            "administrace"
+        ],
+        "searchText": "Globální konfigurace ERP systému včetně účetních dimenzí, měn a parametrů zaokrouhlování."
+    },
+    {
+        "imageId": "image93",
+        "objectType": "erpForm",
+        "screenTitle": "Účetní deník",
+        "erpModule": "Finance / Účetnictví",
+        "semanticSummary": "Evidence účetních zápisů a zaúčtovaných dokladů.",
+        "businessProcess": "Účetní evidence skladových a finančních operací.",
+        "importantFields": [
+            "Evidenční číslo dokladu",
+            "Číslo deníku",
+            "Audit",
+            "Zaúčtováno",
+            "Částka",
+            "Účet MD",
+            "Účet DAL",
+            "Popis",
+            "Datum zaúčtování",
+            "Datum dokladu",
+            "Hospodářské středisko",
+            "Kód akce",
+            "Kalkulační jednice",
+            "Obor",
+            "Zdroj",
+            "Okruh"
+        ],
+        "actions": [],
+        "ocrText": "Účetní deník Zaúčtováno Účet MD Účet DAL Datum zaúčtování Hospodářské středisko Kalkulační jednice Obor Zdroj",
+        "keywords": [
+            "účetní deník",
+            "finance",
+            "účetnictví",
+            "zaúčtování",
+            "účetní dimenze"
+        ],
+        "searchText": "Evidence účetních zápisů a zaúčtovaných dokladů včetně účetních dimenzí a středisek."
+    },
+    {
+        "imageId": "image94",
+        "objectType": "erpForm",
+        "screenTitle": "Struktura hospodářského střediska",
+        "erpModule": "Finance / Organizační struktura",
+        "semanticSummary": "Hierarchická struktura hospodářských středisek a jejich platnost.",
+        "businessProcess": "Správa organizační struktury a nákladových středisek.",
+        "importantFields": [
+            "Hospodářské středisko",
+            "Platnost střediska od",
+            "Platnost střediska do",
+            "Platnost od",
+            "Platnost do",
+            "Údaje platné ke dni"
+        ],
+        "actions": [],
+        "ocrText": "Struktura hospodářského střediska Hospodářské středisko Platnost střediska od Platnost střediska do",
+        "keywords": [
+            "hospodářské středisko",
+            "organizační struktura",
+            "finance",
+            "nákladové středisko"
+        ],
+        "searchText": "Hierarchická struktura hospodářských středisek a jejich časová platnost."
+    },
+    {
+        "imageId": "image95",
+        "objectType": "erpForm",
+        "screenTitle": "Číselník měřených veličin",
+        "erpModule": "Kvalita / Měření",
+        "semanticSummary": "Evidence definovaných měřených veličin a jednotek.",
+        "businessProcess": "Správa parametrů kvality a laboratorních měření.",
+        "importantFields": [
+            "Pevné pořadí",
+            "Název měřené veličiny",
+            "MJ",
+            "Název měrné jednotky"
+        ],
+        "actions": [],
+        "ocrText": "Číselník měřených veličin Název měřené veličiny MJ Název měrné jednotky",
+        "keywords": [
+            "měřené veličiny",
+            "kvalita",
+            "měření",
+            "jednotky"
+        ],
+        "searchText": "Číselník měřených veličin používaných v kvalitě a laboratorních protokolech."
+    },
+    {
+        "imageId": "image96",
+        "objectType": "erpForm",
+        "screenTitle": "Členění akce s Ganttovým grafem",
+        "erpModule": "CRM / Projekty",
+        "semanticSummary": "Plán obchodních jednání a aktivit v Ganttově grafu.",
+        "businessProcess": "Řízení obchodních aktivit a plánování schůzek.",
+        "importantFields": [
+            "Obchodní partner",
+            "Zodpovědný subjekt",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení",
+            "Typ akce",
+            "Čas zahájení"
+        ],
+        "actions": [],
+        "ocrText": "Členění akce s Ganttovým grafem Obchodní jednání v 51 týdnu 2025 Obchodní partner Typ akce Jednání s partnery",
+        "keywords": [
+            "Gantt",
+            "obchodní jednání",
+            "CRM",
+            "projekt",
+            "plánování"
+        ],
+        "searchText": "Plán obchodních jednání a aktivit v Ganttově grafu podle partnerů a termínů."
+    },
+    {
+        "imageId": "image97",
+        "objectType": "erpForm",
+        "screenTitle": "Nabídka vydaná",
+        "erpModule": "CRM / Obchod",
+        "semanticSummary": "Evidence vydané obchodní nabídky včetně položek a cen.",
+        "businessProcess": "Tvorba a správa obchodních nabídek zákazníkům.",
+        "importantFields": [
+            "Evidenční číslo nabídky",
+            "Řada podtyp",
+            "Datum vytvoření",
+            "Datum aktualizace",
+            "Odběratel",
+            "Dodací adresa",
+            "Platnost od do",
+            "Lhůta dodání",
+            "Stav nabídky",
+            "Název zboží",
+            "Množství",
+            "Cena za jednotku",
+            "Cena celkem"
+        ],
+        "actions": [],
+        "ocrText": "Nabídka vydaná Evidenční číslo nabídky Odběratel Dodací podmínky Položky nabídky vydané Cena celkem Stav nabídky",
+        "keywords": [
+            "nabídka",
+            "obchod",
+            "CRM",
+            "cenová nabídka",
+            "odběratel"
+        ],
+        "searchText": "Evidence vydaných obchodních nabídek včetně položek, cen a dodacích podmínek."
+    },
+    {
+        "imageId": "image98",
+        "objectType": "erpForm",
+        "screenTitle": "Interní objednávka vydaná",
+        "erpModule": "Nákup / Interní logistika",
+        "semanticSummary": "Evidence vydané interní objednávky mezi organizačními jednotkami.",
+        "businessProcess": "Interní objednávky a převody zboží.",
+        "importantFields": [
+            "Evidenční číslo objednávky",
+            "Typ objednávky",
+            "Datum vytvoření",
+            "Požadované datum dodání",
+            "Vlastní organizační jednotka",
+            "Dodavatel",
+            "Stav objednávky",
+            "Cena celkem bez DPH",
+            "Kód spojení dodavatele"
+        ],
+        "actions": [
+            "Vykrývající doklady",
+            "Položky dokladu",
+            "Skladové příjemky",
+            "Převedeno na",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Interní objednávka vydaná Typ objednávky Datum vytvoření Požadované datum dodání Stav objednávky Položky dokladu",
+        "keywords": [
+            "interní objednávka",
+            "nákup",
+            "převod zboží",
+            "sklad"
+        ],
+        "searchText": "Evidence vydaných interních objednávek a převodů zboží mezi organizačními jednotkami."
+    },
+    {
+        "imageId": "image99",
+        "objectType": "erpForm",
+        "screenTitle": "Položky interní objednávky vydané",
+        "erpModule": "Nákup / Sklad",
+        "semanticSummary": "Položky vydané interní objednávky a jejich stav.",
+        "businessProcess": "Správa položek interních objednávek.",
+        "importantFields": [
+            "Pořadové číslo položky",
+            "Kód zboží",
+            "Název zboží",
+            "Objednáno",
+            "MJ",
+            "Objednáno skladových jednotek",
+            "Číslo skladu",
+            "Požadované datum dodání"
+        ],
+        "actions": [
+            "Rozpad položky",
+            "Přílohy",
+            "Poznámky",
+            "Přečíslování pořadí",
+            "Stav zásob",
+            "Korekce vykrytí",
+            "Převedená položka",
+            "Multivýběr zboží"
+        ],
+        "ocrText": "Položky interní objednávky vydané Kód zboží Název zboží Objednáno Požadované datum dodání",
+        "keywords": [
+            "interní objednávka",
+            "položky objednávky",
+            "sklad",
+            "zásoby"
+        ],
+        "searchText": "Položky vydané interní objednávky včetně množství, skladů a stavu zásob."
+    },
+    {
+        "imageId": "image100",
+        "objectType": "erpForm",
+        "screenTitle": "Položky interní objednávky přijaté",
+        "erpModule": "Nákup / Sklad",
+        "semanticSummary": "Položky přijaté interní objednávky a jejich dodání.",
+        "businessProcess": "Příjem interních objednávek a sledování dodávek.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Číslo skladu",
+            "Objednáno",
+            "Dodáno",
+            "Skladová MJ",
+            "Požadované datum dodání"
+        ],
+        "actions": [
+            "Přílohy/Poznámky",
+            "Konfigurace produktu",
+            "Zařazeno do výroby",
+            "Vytvořeno z",
+            "Položka je vykryta",
+            "Převedená položka",
+            "Zajištění",
+            "Stav zásob"
+        ],
+        "ocrText": "Položky interní objednávky přijaté Kód zboží Název zboží Objednáno Dodáno Stav zásob",
+        "keywords": [
+            "interní objednávka",
+            "přijaté položky",
+            "sklad",
+            "dodávka"
+        ],
+        "searchText": "Položky přijaté interní objednávky včetně dodaného množství a stavu zásob."
+    },
+    {
+        "imageId": "image101",
+        "objectType": "erpForm",
+        "screenTitle": "Dodací list vydaný",
+        "erpModule": "Sklad / Expedice",
+        "semanticSummary": "Evidence vydaného dodacího listu pro zákazníka včetně dopravy, úhrady a stavu vyskladnění.",
+        "businessProcess": "Expedice zboží zákazníkům a řízení dodacích listů.",
+        "importantFields": [
+            "Evidenční číslo dodacího listu",
+            "Řada podtyp",
+            "Číslo rozvozové trasy",
+            "Datum vytvoření",
+            "Datum zdanitelného plnění",
+            "Vlastní organizační jednotka",
+            "Hospodářské středisko",
+            "Datum dodání",
+            "Plnění",
+            "Odběratel",
+            "Dodací adresa",
+            "Způsob dopravy",
+            "Způsob úhrady",
+            "Cena celkem bez DPH",
+            "Cena celkem s DPH",
+            "Stav vyskladnění",
+            "Stav dokladu"
+        ],
+        "actions": [
+            "Položky dokladu",
+            "Skladové výdejky",
+            "Vykrývané objednávky",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Dodací list vydaný Evidenční číslo dodacího listu Odběratel Způsob dopravy Způsob úhrady Stav vyskladnění Stav dokladu",
+        "keywords": [
+            "dodací list",
+            "expedice",
+            "sklad",
+            "odběratel",
+            "vyskladnění"
+        ],
+        "searchText": "Evidence vydaných dodacích listů včetně odběratele, dopravy, úhrady a stavu vyskladnění."
+    },
+    {
+        "imageId": "image102",
+        "objectType": "erpForm",
+        "screenTitle": "Položky dokladu",
+        "erpModule": "Sklad / Expedice",
+        "semanticSummary": "Položky vydaného dodacího listu včetně množství, skladů a cen.",
+        "businessProcess": "Správa položek dodacího listu a expedice zboží.",
+        "importantFields": [
+            "Pořadové číslo položky",
+            "Kód zboží",
+            "Název zboží",
+            "Množství",
+            "MJ",
+            "Číslo skladu",
+            "Cena za jednotku",
+            "Cena celkem",
+            "Množství skladových jednotek",
+            "Skladová MJ"
+        ],
+        "actions": [
+            "Rozpad položky",
+            "Marže za položku",
+            "Stav zásob",
+            "Výběr z umístění",
+            "Výběr z dopravy",
+            "Multivýběr výkazů",
+            "Multivýběr zboží"
+        ],
+        "ocrText": "Položky dokladu Kód zboží Název zboží Množství Cena za jednotku Cena celkem Stav zásob",
+        "keywords": [
+            "položky dodacího listu",
+            "sklad",
+            "expedice",
+            "zásoby",
+            "cena"
+        ],
+        "searchText": "Položky vydaného dodacího listu včetně skladů, množství a cen."
+    },
+    {
+        "imageId": "image103",
+        "objectType": "erpForm",
+        "screenTitle": "Rozpad položky dokladu dle rozlišovacích atributů",
+        "erpModule": "Sklad / Traceabilita",
+        "semanticSummary": "Rozpad skladové položky podle šarží, expirací a umístění.",
+        "businessProcess": "Traceabilita zásob a sledování šarží.",
+        "importantFields": [
+            "Množství",
+            "Dodáno skladových jednotek",
+            "Datum expirace",
+            "Rozměr",
+            "Šarže",
+            "Umístění",
+            "Zajištěno skladových jednotek",
+            "Název umístění"
+        ],
+        "actions": [
+            "Výběr ze stavu zásob",
+            "Související rozpady",
+            "Složení z dílů",
+            "Atesty",
+            "Parametry statku",
+            "Logistická etiketa",
+            "Přílohy"
+        ],
+        "ocrText": "Rozpad položky dokladu dle rozlišovacích atributů Datum expirace Šarže Umístění",
+        "keywords": [
+            "šarže",
+            "expirace",
+            "traceabilita",
+            "rozpad položky",
+            "sklad"
+        ],
+        "searchText": "Rozpad skladových položek podle šarží, expirací a skladových atributů."
+    },
+    {
+        "imageId": "image104",
+        "objectType": "erpForm",
+        "screenTitle": "Interní objednávka přijatá",
+        "erpModule": "Sklad / Interní logistika",
+        "semanticSummary": "Evidence přijaté interní objednávky mezi sklady nebo organizačními jednotkami.",
+        "businessProcess": "Příjem interních objednávek a meziskladové převody.",
+        "importantFields": [
+            "Evidenční číslo objednávky",
+            "Řada podtyp",
+            "Datum zaevidování",
+            "Požadované datum dodání",
+            "Číslo rozvozové trasy",
+            "Vlastní organizační jednotka",
+            "Odběratel",
+            "Stav objednávky",
+            "Cena celkem bez DPH"
+        ],
+        "actions": [
+            "Vytvořené doklady",
+            "Skladové výdejky",
+            "Položky dokladu",
+            "Tvorba dokladu",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Interní objednávka přijatá Odběratel Stav objednávky Položky dokladu",
+        "keywords": [
+            "interní objednávka",
+            "meziskladový převod",
+            "sklad",
+            "objednávka"
+        ],
+        "searchText": "Evidence přijatých interních objednávek mezi organizačními jednotkami."
+    },
+    {
+        "imageId": "image105",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Seznam dávek",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní seznam skladových dávek určených ke zpracování ve WMS.",
+        "businessProcess": "Mobilní zpracování skladových operací.",
+        "importantFields": [
+            "Zdrojový doklad",
+            "Datum",
+            "Čas",
+            "Stav",
+            "Obchodní partner",
+            "Sklad",
+            "Kód dávky"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další",
+            "Informace"
+        ],
+        "ocrText": "QI WMS Seznam dávek Zdrojový doklad Datum Stav Obchodní partner Kód dávky",
+        "keywords": [
+            "WMS",
+            "dávky",
+            "mobilní sklad",
+            "expedice",
+            "sklad"
+        ],
+        "searchText": "Mobilní seznam skladových dávek pro zpracování ve WMS."
+    },
+    {
+        "imageId": "image106",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Výběr množství",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní obrazovka pro zadání množství a výběr šarže.",
+        "businessProcess": "Mobilní vyskladnění a práce se šaržemi.",
+        "importantFields": [
+            "Název produktu",
+            "Datum expirace",
+            "Šarže",
+            "Množství"
+        ],
+        "actions": [
+            "Plus",
+            "Minus",
+            "Další",
+            "Zpět"
+        ],
+        "ocrText": "QI WMS Výběr množství Datum expirace Šarže Množství",
+        "keywords": [
+            "WMS",
+            "výběr množství",
+            "šarže",
+            "mobilní sklad"
+        ],
+        "searchText": "Mobilní zadání množství a výběr šarže při skladových operacích."
+    },
+    {
+        "imageId": "image107",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Zpracování dávky",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní zpracování dávky s položkami pro vyskladnění.",
+        "businessProcess": "WMS picking a vyskladnění objednávek.",
+        "importantFields": [
+            "Výchozí skladová pozice",
+            "Název produktu",
+            "Vstup",
+            "Zbývá",
+            "Načteno",
+            "Požad",
+            "MJ",
+            "Kód zboží"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další",
+            "Uzavřít"
+        ],
+        "ocrText": "QI WMS Zpracování dávky Název produktu Zbývá Načteno Požad",
+        "keywords": [
+            "WMS",
+            "zpracování dávky",
+            "picking",
+            "mobilní sklad"
+        ],
+        "searchText": "Mobilní zpracování skladové dávky a picking položek ve WMS."
+    },
+    {
+        "imageId": "image108",
+        "objectType": "erpForm",
+        "screenTitle": "Interní objednávka vydaná",
+        "erpModule": "Sklad / Interní logistika",
+        "semanticSummary": "Evidence vydané interní objednávky a jejího zaskladnění skladovými příjemkami.",
+        "businessProcess": "Řízení interních objednávek a meziskladových převodů.",
+        "importantFields": [
+            "Evidenční číslo objednávky",
+            "Typ objednávky",
+            "Datum vytvoření",
+            "Požadované datum dodání",
+            "Vlastní organizační jednotka",
+            "Dodavatel",
+            "Stav objednávky",
+            "Cena celkem bez DPH",
+            "Číslo skladové příjemky",
+            "Datum vytvoření příjemky",
+            "Název skladu"
+        ],
+        "actions": [
+            "Vykrývající doklady",
+            "Skladové příjemky",
+            "Položky dokladu",
+            "Převedeno na",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Interní objednávka vydaná Zaskladnění interní objednávky skladovými příjemkami",
+        "keywords": [
+            "interní objednávka",
+            "skladová příjemka",
+            "meziskladový převod",
+            "sklad"
+        ],
+        "searchText": "Evidence vydaných interních objednávek včetně návazných skladových příjemek."
+    },
+    {
+        "imageId": "image109",
+        "objectType": "erpForm",
+        "screenTitle": "Skladová příjemka - meziskladový převod",
+        "erpModule": "Sklad / Příjem",
+        "semanticSummary": "Skladová příjemka vzniklá z meziskladového převodu.",
+        "businessProcess": "Příjem zboží mezi sklady.",
+        "importantFields": [
+            "Číslo skladové příjemky",
+            "Vytvořeno z výdejky",
+            "Přijímací sklad",
+            "Vydávající sklad",
+            "Datum vytvoření",
+            "Vytvořil",
+            "Hospodářské středisko",
+            "Kód akce",
+            "Zdroj",
+            "Stav skladového dokladu"
+        ],
+        "actions": [
+            "Vykrývané doklady",
+            "Zaskladnit",
+            "Položky dokladu",
+            "Související doklady",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Skladová příjemka meziskladový převod Přijímací sklad Vydávající sklad Stav skladového dokladu",
+        "keywords": [
+            "skladová příjemka",
+            "meziskladový převod",
+            "příjem",
+            "sklad"
+        ],
+        "searchText": "Skladová příjemka vytvořená z meziskladového převodu mezi sklady."
+    },
+    {
+        "imageId": "image110",
+        "objectType": "erpForm",
+        "screenTitle": "Položky skladové příjemky",
+        "erpModule": "Sklad / Příjem",
+        "semanticSummary": "Položky skladové příjemky včetně přijatého množství a umístění.",
+        "businessProcess": "Příjem zboží na sklad.",
+        "importantFields": [
+            "Kód zboží",
+            "Interní kód produktu",
+            "Název zboží",
+            "Přijato",
+            "MJ",
+            "Cena za jednotku",
+            "Cena celkem",
+            "Umístění",
+            "Přijato skladových jednotek",
+            "Skladová MJ"
+        ],
+        "actions": [
+            "Rozpad položky",
+            "Výběr z výdejky",
+            "Výběr z dopravy",
+            "Položky záměny zboží",
+            "Logistická etiketa",
+            "Manipulační jednotky",
+            "Multivýběr zboží"
+        ],
+        "ocrText": "Položky skladové příjemky Kód zboží Název zboží Přijato Cena celkem Umístění",
+        "keywords": [
+            "skladová příjemka",
+            "položky příjemky",
+            "sklad",
+            "příjem zboží"
+        ],
+        "searchText": "Položky skladové příjemky včetně množství, umístění a skladových jednotek."
+    },
+    {
+        "imageId": "image111",
+        "objectType": "erpForm",
+        "screenTitle": "Faktura vydaná",
+        "erpModule": "Finance / Fakturace",
+        "semanticSummary": "Evidence vydané faktury zákazníkovi včetně platebních podmínek, dopravy a návaznosti na skladové doklady.",
+        "businessProcess": "Vystavení a správa vydaných faktur.",
+        "importantFields": [
+            "Evidenční číslo dokladu",
+            "Variabilní symbol",
+            "Původní evidenční číslo",
+            "Řada",
+            "Datum vytvoření",
+            "Datum zdanitelného plnění",
+            "Datum splatnosti",
+            "Počet dnů splatnosti",
+            "Datum zaúčtování",
+            "Vlastní organizační jednotka",
+            "Hospodářské středisko",
+            "Odběratel",
+            "Dodací adresa",
+            "Číslo účtu",
+            "Kód banky",
+            "Způsob dopravy",
+            "Způsob úhrady",
+            "Cena celkem bez DPH",
+            "Celkem DPH",
+            "Cena celkem s DPH",
+            "Stav dokladu"
+        ],
+        "actions": [
+            "Vykrývané objednávky",
+            "Připojené dodací listy",
+            "Položky dokladu",
+            "Skladové výdejky",
+            "Proforma faktury",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Faktura vydaná Variabilní symbol Odběratel Způsob úhrady Datum splatnosti Stav dokladu",
+        "keywords": [
+            "faktura vydaná",
+            "fakturace",
+            "odběratel",
+            "úhrada",
+            "finance"
+        ],
+        "searchText": "Evidence vydaných faktur včetně odběratele, úhrady, dopravy a návazných skladových dokladů."
+    },
+    {
+        "imageId": "image112",
+        "objectType": "erpForm",
+        "screenTitle": "Pokladní příjemka",
+        "erpModule": "Finance / Pokladna",
+        "semanticSummary": "Evidence pokladního příjmového dokladu včetně odběratele a návaznosti na sklad.",
+        "businessProcess": "Příjem hotovostních plateb a pokladní operace.",
+        "importantFields": [
+            "Evidenční číslo dokladu",
+            "Číslo pokladny",
+            "Řada",
+            "Datum vytvoření",
+            "Datum zaúčtování",
+            "Identifikace pobočky",
+            "Vlastní organizační jednotka",
+            "Hospodářské středisko",
+            "Plnění",
+            "Odběratel",
+            "DIČ odběratele",
+            "Předal",
+            "Cena celkem bez DPH",
+            "Celkem DPH",
+            "Cena celkem",
+            "Platba kartou",
+            "Stav dokladu"
+        ],
+        "actions": [
+            "Vykrývané objednávky",
+            "Připojené dodací listy",
+            "Položky dokladu",
+            "Skladové výdejky",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Pokladní příjemka Číslo pokladny Odběratel Cena celkem Stav dokladu",
+        "keywords": [
+            "pokladna",
+            "pokladní příjemka",
+            "hotovost",
+            "finance"
+        ],
+        "searchText": "Evidence pokladních příjmových dokladů a hotovostních plateb."
+    },
+    {
+        "imageId": "image113",
+        "objectType": "erpForm",
+        "screenTitle": "Objednávka přijatá",
+        "erpModule": "Obchod / Prodej",
+        "semanticSummary": "Evidence přijaté zákaznické objednávky včetně dopravy, úhrady a termínů dodání.",
+        "businessProcess": "Příjem a zpracování zákaznických objednávek.",
+        "importantFields": [
+            "Evidenční číslo objednávky",
+            "Řada podtyp",
+            "Datum zaevidování",
+            "Zaevidoval",
+            "Vlastní organizační jednotka",
+            "Hospodářské středisko",
+            "Požadované datum dodání",
+            "Potvrzené datum dodání",
+            "Číslo rozvozové trasy",
+            "Způsob dopravy",
+            "Způsob úhrady",
+            "Plnění",
+            "Odběratel",
+            "Kontaktní osoba",
+            "Cena celkem bez DPH",
+            "Celkem DPH",
+            "Cena celkem s DPH",
+            "Stav objednávky"
+        ],
+        "actions": [
+            "Předpokládaná marže",
+            "Vykrývání objednávek",
+            "Položky dokladu",
+            "Použité nabídky",
+            "Převedeno na VO",
+            "Tvorba dokladu",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Objednávka přijatá Odběratel Způsob dopravy Způsob úhrady Stav objednávky",
+        "keywords": [
+            "objednávka přijatá",
+            "prodej",
+            "odběratel",
+            "doprava",
+            "objednávky"
+        ],
+        "searchText": "Evidence přijatých zákaznických objednávek včetně dopravy, úhrady a dodacích termínů."
+    },
+    {
+        "imageId": "image114",
+        "objectType": "erpForm",
+        "screenTitle": "Položky objednávky přijaté",
+        "erpModule": "Obchod / Prodej",
+        "semanticSummary": "Položky přijaté objednávky včetně množství, cen a skladových údajů.",
+        "businessProcess": "Správa položek zákaznických objednávek.",
+        "importantFields": [
+            "Pořadové číslo položky",
+            "Kód zboží",
+            "Název zboží",
+            "Objednáno",
+            "MJ",
+            "Cena za jednotku",
+            "Cena celkem",
+            "Číslo skladu",
+            "Požadované datum dodání",
+            "Hmotnost celkem",
+            "Objem celkem"
+        ],
+        "actions": [
+            "Rozpad položky",
+            "Přílohy/Poznámky",
+            "Marže za položku",
+            "Konfigurace produktu",
+            "Stav zásob",
+            "Vykrýt",
+            "Převod/Zajištění/Balení",
+            "Výběr z nabídek",
+            "Výběr vydaných objednávek",
+            "Multivýběr zboží"
+        ],
+        "ocrText": "Položky objednávky přijaté Kód zboží Objednáno Cena celkem Stav zásob",
+        "keywords": [
+            "položky objednávky",
+            "prodej",
+            "zboží",
+            "cena",
+            "zásoby"
+        ],
+        "searchText": "Položky zákaznické objednávky včetně množství, cen a skladových údajů."
+    },
+    {
+        "imageId": "image115",
+        "objectType": "erpForm",
+        "screenTitle": "Objednávka přijatá - detail dopravy",
+        "erpModule": "Obchod / Logistika",
+        "semanticSummary": "Detail přijaté objednávky zaměřený na plánování rozvozové trasy.",
+        "businessProcess": "Plánování dopravy a expedice objednávek.",
+        "importantFields": [
+            "Potvrzené datum dodání",
+            "Číslo rozvozové trasy"
+        ],
+        "actions": [],
+        "ocrText": "Potvrzené datum dodání Číslo rozvozové trasy",
+        "keywords": [
+            "rozvozová trasa",
+            "doprava",
+            "objednávka",
+            "logistika"
+        ],
+        "searchText": "Přiřazení rozvozové trasy k zákaznické objednávce."
+    },
+    {
+        "imageId": "image116",
+        "objectType": "erpForm",
+        "screenTitle": "Dodací list vydaný",
+        "erpModule": "Sklad / Expedice",
+        "semanticSummary": "Evidence vydaného dodacího listu navázaného na zákaznickou objednávku.",
+        "businessProcess": "Expedice zákaznických objednávek.",
+        "importantFields": [
+            "Řada podtyp",
+            "Číslo rozvozové trasy",
+            "Datum vytvoření",
+            "Datum zdanitelného plnění",
+            "Vlastní organizační jednotka",
+            "Hospodářské středisko",
+            "Datum dodání",
+            "Odběratel",
+            "Způsob dopravy",
+            "Způsob úhrady",
+            "Stav dokladu"
+        ],
+        "actions": [
+            "Položky dokladu",
+            "Vykrývané objednávky",
+            "Skladové výdejky",
+            "Další informace",
+            "Tisk"
+        ],
+        "ocrText": "Dodací list vydaný Číslo rozvozové trasy Odběratel Způsob dopravy",
+        "keywords": [
+            "dodací list",
+            "expedice",
+            "rozvoz",
+            "sklad"
+        ],
+        "searchText": "Vydaný dodací list vytvořený z objednávky zákazníka."
+    },
+    {
+        "imageId": "image117",
+        "objectType": "erpForm",
+        "screenTitle": "Položky dokladu",
+        "erpModule": "Sklad / Expedice",
+        "semanticSummary": "Položky vydaného dodacího listu s množstvím, cenami a skladovými údaji.",
+        "businessProcess": "Expedice položek zákaznické objednávky.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Množství",
+            "MJ",
+            "Číslo skladu",
+            "Cena za jednotku",
+            "Cena celkem",
+            "Množství skladových jednotek"
+        ],
+        "actions": [
+            "Rozpad položky",
+            "Marže za položku",
+            "Stav zásob",
+            "Výběr z umístění",
+            "Výběr z dopravy",
+            "Nedodáno odběrateli",
+            "Multivýběr zboží"
+        ],
+        "ocrText": "Položky dokladu Kód zboží Množství Cena celkem",
+        "keywords": [
+            "dodací list",
+            "položky",
+            "expedice",
+            "sklad"
+        ],
+        "searchText": "Položky vydaného dodacího listu včetně skladových a cenových údajů."
+    },
+    {
+        "imageId": "image118",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Seznam dávek",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní seznam dávek určených pro expedici a picking.",
+        "businessProcess": "Mobilní řízení skladových dávek ve WMS.",
+        "importantFields": [
+            "Zdrojový doklad",
+            "Datum",
+            "Čas",
+            "Stav",
+            "Obchodní partner",
+            "Způsob dopravy",
+            "Kód dávky"
+        ],
+        "actions": [
+            "Informace",
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Seznam dávek Zdrojový doklad Obchodní partner Způsob dopravy",
+        "keywords": [
+            "WMS",
+            "dávky",
+            "picking",
+            "expedice"
+        ],
+        "searchText": "Mobilní seznam skladových dávek pro expedici zákaznických objednávek."
+    },
+    {
+        "imageId": "image119",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Zpracování dávky",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní zpracování dávky s pickingem produktů podle šarží a expirací.",
+        "businessProcess": "Mobilní picking a expedice zboží.",
+        "importantFields": [
+            "Název produktu",
+            "Vstup",
+            "Zbývá",
+            "Načteno",
+            "Požad",
+            "MJ",
+            "Kód zboží",
+            "Datum expirace",
+            "Šarže",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další",
+            "Uzavřít"
+        ],
+        "ocrText": "QI WMS Zpracování dávky Název produktu Datum expirace Šarže Čárový kód",
+        "keywords": [
+            "WMS",
+            "picking",
+            "šarže",
+            "expirace",
+            "čárový kód"
+        ],
+        "searchText": "Mobilní zpracování skladové dávky s pickingem dle šarží a expirací."
+    },
+    {
+        "imageId": "image120",
+        "objectType": "erpForm",
+        "screenTitle": "Informace",
+        "erpModule": "WMS / Sklad",
+        "semanticSummary": "Informační dialog potvrzující vytvoření skladových dokladů.",
+        "businessProcess": "Potvrzení dokončení skladové operace.",
+        "importantFields": [
+            "Číslo vytvořeného skladového dokladu"
+        ],
+        "actions": [
+            "OK",
+            "Podrobnosti"
+        ],
+        "ocrText": "Byly vytvořeny skladové doklady viz Podrobnosti",
+        "keywords": [
+            "informace",
+            "skladové doklady",
+            "potvrzení",
+            "WMS"
+        ],
+        "searchText": "Potvrzení o vytvoření skladových dokladů po dokončení skladové operace."
+    },
+    {
+        "imageId": "image121",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Zpracování dávky",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní zpracování skladové dávky s výběrem konkrétní skladové pozice pomocí čárového kódu.",
+        "businessProcess": "Mobilní picking a expedice zboží podle skladových pozic.",
+        "importantFields": [
+            "Zdrojový doklad",
+            "Obchodní partner",
+            "Název produktu",
+            "Vstup",
+            "Zbývá",
+            "Načteno",
+            "Požad",
+            "Kód zboží",
+            "Datum expirace",
+            "Šarže",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další",
+            "Uzavřít"
+        ],
+        "ocrText": "QI WMS Zpracování dávky Čárový kód EXP2 Datum expirace Šarže",
+        "keywords": [
+            "WMS",
+            "picking",
+            "pozice",
+            "čárový kód",
+            "šarže"
+        ],
+        "searchText": "Mobilní zpracování dávky s načítáním skladové pozice pomocí čárového kódu."
+    },
+    {
+        "imageId": "image122",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Výběr skladové zásoby",
+        "erpModule": "WMS / Sklad",
+        "semanticSummary": "Výběr konkrétní skladové zásoby podle pozice, expirace a šarže.",
+        "businessProcess": "Výběr skladové zásoby při pickingu.",
+        "importantFields": [
+            "Množství",
+            "Pozice",
+            "Datum expirace",
+            "Limit",
+            "Šarže",
+            "Sklad"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Výběr skladové zásoby Pozice Datum expirace Šarže Sklad",
+        "keywords": [
+            "WMS",
+            "skladová zásoba",
+            "pozice",
+            "šarže",
+            "expirace"
+        ],
+        "searchText": "Výběr skladové zásoby podle pozice, expirace a šarže při mobilním pickingu."
+    },
+    {
+        "imageId": "image123",
+        "objectType": "erpForm",
+        "screenTitle": "Plánování výroby",
+        "erpModule": "Výroba / APS plánování",
+        "semanticSummary": "Hlavní formulář plánování výroby pro výpočet výrobních plánů a kapacit.",
+        "businessProcess": "APS plánování výroby a materiálových potřeb.",
+        "importantFields": [
+            "Pracovní datum",
+            "Datum/čas plánu",
+            "Použitá dávka"
+        ],
+        "actions": [
+            "Spustit výpočet",
+            "Zobrazit APS",
+            "Uložit výsledek",
+            "Spočítat a uložit",
+            "Výpočet plánu",
+            "Výrobní příkazy",
+            "Fronty práce",
+            "Návrhy zakázek",
+            "Potřeba materiálu",
+            "Kapacitní plán",
+            "Nastavení",
+            "Protokoly"
+        ],
+        "ocrText": "Plánování výroby Spustit výpočet Výpočet plánu Výrobní příkazy Potřeba materiálu",
+        "keywords": [
+            "APS",
+            "plánování výroby",
+            "kapacity",
+            "výrobní příkazy",
+            "MRP"
+        ],
+        "searchText": "APS plánování výroby, kapacit a materiálových potřeb."
+    },
+    {
+        "imageId": "image124",
+        "objectType": "erpForm",
+        "screenTitle": "Položky objednávek přijatých",
+        "erpModule": "Obchod / Plánování",
+        "semanticSummary": "Seznam položek zákaznických objednávek vstupujících do plánování výroby.",
+        "businessProcess": "Vyhodnocení poptávky a plánování výroby.",
+        "importantFields": [
+            "Pracovní datum",
+            "Počet dnů",
+            "Interní kód produktu",
+            "Kód zboží",
+            "Název zboží",
+            "Datum dostupnosti",
+            "Evidenční číslo objednávky"
+        ],
+        "actions": [
+            "Zobrazit zpožděné"
+        ],
+        "ocrText": "Položky objednávek přijatých Datum dostupnosti Evidenční číslo objednávky",
+        "keywords": [
+            "objednávky",
+            "plánování",
+            "výroba",
+            "zpoždění",
+            "poptávka"
+        ],
+        "searchText": "Položky zákaznických objednávek používané pro plánování výroby a sledování zpoždění."
+    },
+    {
+        "imageId": "image125",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Zpracování dávky",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní zpracování dávky s načtením konkrétního produktu pomocí čárového kódu.",
+        "businessProcess": "Mobilní picking produktů.",
+        "importantFields": [
+            "Název produktu",
+            "Vstup",
+            "Zbývá",
+            "Načteno",
+            "Požad",
+            "MJ",
+            "Kód zboží",
+            "Datum expirace",
+            "Šarže",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další",
+            "Uzavřít"
+        ],
+        "ocrText": "QI WMS Zpracování dávky Dort 001 Datum expirace Šarže",
+        "keywords": [
+            "WMS",
+            "produkt",
+            "čárový kód",
+            "picking"
+        ],
+        "searchText": "Mobilní picking produktu pomocí čárového kódu ve WMS."
+    },
+    {
+        "imageId": "image126",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Výběr skladové zásoby",
+        "erpModule": "WMS / Sklad",
+        "semanticSummary": "Výběr dostupné skladové zásoby pro produkt s expirací a šarží.",
+        "businessProcess": "Výběr zásoby při expedici nebo pickingu.",
+        "importantFields": [
+            "Množství",
+            "Pozice",
+            "Datum expirace",
+            "Limit",
+            "Šarže",
+            "Sklad"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Výběr skladové zásoby Datum expirace Šarže Sklad",
+        "keywords": [
+            "WMS",
+            "zásoba",
+            "šarže",
+            "expirace",
+            "sklad"
+        ],
+        "searchText": "Výběr skladové zásoby pro konkrétní produkt podle šarže a expirace."
+    },
+    {
+        "imageId": "image127",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Uživatelské funkce",
+        "erpModule": "WMS / Konfigurace",
+        "semanticSummary": "Seznam externích uživatelských funkcí dostupných v mobilním WMS.",
+        "businessProcess": "Rozšíření funkcionality mobilního skladu.",
+        "importantFields": [
+            "Název externí funkce"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Uživatelské funkce Tvorba nové manipulační jednotky",
+        "keywords": [
+            "WMS",
+            "uživatelské funkce",
+            "manipulační jednotka"
+        ],
+        "searchText": "Externí uživatelské funkce mobilního WMS včetně tvorby manipulačních jednotek."
+    },
+    {
+        "imageId": "image128",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Výběr cílové pozice",
+        "erpModule": "WMS / Sklad",
+        "semanticSummary": "Výběr cílové skladové pozice pro přeskladnění nebo expedici.",
+        "businessProcess": "Určení cílového umístění ve skladu.",
+        "importantFields": [
+            "Označení pozice",
+            "Název pozice",
+            "Čárový kód"
+        ],
+        "actions": [
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Výběr cílové pozice EXP1 Expedice",
+        "keywords": [
+            "WMS",
+            "pozice",
+            "expedice",
+            "umístění"
+        ],
+        "searchText": "Výběr cílové skladové pozice při skladové operaci."
+    },
+    {
+        "imageId": "image129",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Výběr množství",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Mobilní formulář pro zadání vybíraného množství produktu se šarží a expirací.",
+        "businessProcess": "Potvrzení množství při pickingu.",
+        "importantFields": [
+            "Název produktu",
+            "Datum expirace",
+            "Šarže",
+            "Množství"
+        ],
+        "actions": [
+            "Zvýšení množství",
+            "Snížení množství",
+            "Další"
+        ],
+        "ocrText": "QI WMS Výběr množství Datum expirace Šarže Množství",
+        "keywords": [
+            "WMS",
+            "množství",
+            "picking",
+            "šarže",
+            "expirace"
+        ],
+        "searchText": "Zadání vybíraného množství produktu při mobilním pickingu."
+    },
+    {
+        "imageId": "image130",
+        "objectType": "erpForm",
+        "screenTitle": "QI WMS - Seznam dávek",
+        "erpModule": "WMS / Mobilní sklad",
+        "semanticSummary": "Seznam skladových dávek určených ke zpracování v mobilním WMS.",
+        "businessProcess": "Řízení skladových dávek a expedice.",
+        "importantFields": [
+            "Zdrojový doklad",
+            "Datum",
+            "Čas",
+            "Stav",
+            "Obchodní partner",
+            "Zdrojové doklady",
+            "Sklad",
+            "Kód dávky"
+        ],
+        "actions": [
+            "Informace",
+            "Aktualizace",
+            "Další"
+        ],
+        "ocrText": "QI WMS Seznam dávek Zdrojový doklad Obchodní partner Kód dávky",
+        "keywords": [
+            "WMS",
+            "dávka",
+            "expedice",
+            "mobilní sklad"
+        ],
+        "searchText": "Seznam skladových dávek určených ke zpracování v mobilním WMS."
+    },
+    {
+        "imageId": "image131",
+        "objectType": "erpForm",
+        "screenTitle": "Zakázka položka - operace",
+        "erpModule": "Výroba / Operace",
+        "semanticSummary": "Seznam výrobních operací na zakázkách filtrovaný podle technologie nebo operace.",
+        "businessProcess": "Řízení a sledování výrobních operací.",
+        "importantFields": [
+            "Název sestavy",
+            "Mzdový lístek",
+            "Název operace",
+            "Čas kusový",
+            "Čas přípravy",
+            "Čas celkem",
+            "Množství",
+            "Množství vykázané",
+            "Množství neshodné",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení"
+        ],
+        "actions": [
+            "Operace",
+            "Kapacity",
+            "Pracovní výkazy",
+            "Operace ve frontě",
+            "Materiál na operace",
+            "Technologie",
+            "Technologický postup",
+            "Nářadí a přípravky",
+            "Dílčí kroky",
+            "Plán kontrol",
+            "Tisk"
+        ],
+        "ocrText": "Zakázka položka operace Kompletrace kola Montáž zadního kola",
+        "keywords": [
+            "výroba",
+            "operace",
+            "technologie",
+            "pracovní výkazy",
+            "kapacity"
+        ],
+        "searchText": "Seznam výrobních operací zakázky včetně časů, množství a plánovaných termínů."
+    },
+    {
+        "imageId": "image132",
+        "objectType": "erpDialog",
+        "screenTitle": "Nastavení přenosu položek",
+        "erpModule": "Doklady / Přenos dat",
+        "semanticSummary": "Dialog pro nastavení způsobu kopírování položek mezi doklady.",
+        "businessProcess": "Přenos položek mezi obchodními nebo skladovými doklady.",
+        "importantFields": [
+            "Kopírovat všechny položky",
+            "Kopírovat pouze nepoužité položky",
+            "Nekopírovat položky",
+            "Přenášet i položky s nulovým množstvím",
+            "Aktualizovat ceny"
+        ],
+        "actions": [
+            "OK"
+        ],
+        "ocrText": "Nastavení přenosu položek Kopírovat všechny položky",
+        "keywords": [
+            "kopírování položek",
+            "přenos dokladů",
+            "nastavení"
+        ],
+        "searchText": "Nastavení způsobu přenosu a kopírování položek mezi doklady."
+    },
+    {
+        "imageId": "image133",
+        "objectType": "erpForm",
+        "screenTitle": "Objednávka vydaná",
+        "erpModule": "Nákup",
+        "semanticSummary": "Vydaná objednávka vytvořená z přijaté nabídky dodavatele.",
+        "businessProcess": "Nákup materiálu nebo služeb od dodavatele.",
+        "importantFields": [
+            "Evidenční číslo objednávky",
+            "Řada dokladu",
+            "Dodavatel",
+            "Požadované datum dodání",
+            "Potvrzené datum dodání",
+            "Cena celkem",
+            "Stav objednávky"
+        ],
+        "actions": [
+            "Příjemky - kooperace",
+            "Vykrývání objednávek",
+            "Použité nabídky",
+            "Položky dokladu",
+            "Tisk"
+        ],
+        "ocrText": "Objednávka vydaná Dodavatel Stav objednávky Odsouhlasena",
+        "keywords": [
+            "objednávka vydaná",
+            "nákup",
+            "dodavatel",
+            "nabídka"
+        ],
+        "searchText": "Vydaná objednávka dodavateli vytvořená z přijaté nabídky."
+    },
+    {
+        "imageId": "image134",
+        "objectType": "erpForm",
+        "screenTitle": "Dodací list přijatý",
+        "erpModule": "Nákup / Sklad",
+        "semanticSummary": "Přijatý dodací list od dodavatele s možností tvorby skladových příjemek a faktur.",
+        "businessProcess": "Příjem dodávky od dodavatele a naskladnění.",
+        "importantFields": [
+            "Evidenční číslo dodacího listu",
+            "Dodavatel",
+            "Datum zaevidování",
+            "Cizí identifikátor dokladu",
+            "Plnění",
+            "Ceny jsou uváděny",
+            "Způsob dopravy",
+            "Dodací podmínky",
+            "Hmotnost brutto",
+            "Hmotnost netto",
+            "Cena celkem po ocenění",
+            "Stav dokladu"
+        ],
+        "actions": [
+            "Celní doklady",
+            "Oceňování",
+            "Vytvořit fakturu",
+            "Tvorba skladových příjemek",
+            "Položky dokladu",
+            "Skladové příjemky",
+            "Výdejy - kooperace",
+            "Tisk"
+        ],
+        "ocrText": "Dodací list přijatý Dodavatel Vytvořit fakturu Tvorba skladových příjemek",
+        "keywords": [
+            "dodací list",
+            "příjem zboží",
+            "nákup",
+            "skladová příjemka"
+        ],
+        "searchText": "Přijatý dodací list od dodavatele s návazností na skladové příjemky a faktury."
+    },
+    {
+        "imageId": "image136",
+        "objectType": "erpTable",
+        "screenTitle": "Rozpad položky dokladu dle rozlišovacích atributů",
+        "erpModule": "Sklad / Traceabilita",
+        "semanticSummary": "Rozpad skladové položky podle rozlišovacích atributů a čárových kódů.",
+        "businessProcess": "Evidence šarží, sériových čísel nebo logistických jednotek.",
+        "importantFields": [
+            "Množství",
+            "Dodáno",
+            "Čárový kód (RA)"
+        ],
+        "actions": [],
+        "ocrText": "Rozpad položky dokladu dle rozlišovacích atributů Čárový kód",
+        "keywords": [
+            "rozlišovací atributy",
+            "čárový kód",
+            "traceabilita",
+            "šarže"
+        ],
+        "searchText": "Rozpad položky skladu podle rozlišovacích atributů a čárových kódů."
+    },
+    {
+        "imageId": "image137",
+        "objectType": "erpForm",
+        "screenTitle": "Problémy zjištěné při plánování výroby",
+        "erpModule": "Výroba / APS plánování",
+        "semanticSummary": "Seznam problémů a chyb zjištěných při výpočtu výrobního plánu.",
+        "businessProcess": "Kontrola konzistence dat a dostupnosti zdrojů při plánování výroby.",
+        "importantFields": [
+            "Datum/čas plánu",
+            "Problém",
+            "Úroveň problému",
+            "Priorita",
+            "Popis problému"
+        ],
+        "actions": [],
+        "ocrText": "Problémy zjištěné při plánování výroby invalid product incomplete",
+        "keywords": [
+            "APS",
+            "plánování",
+            "chyby",
+            "problémy",
+            "výroba"
+        ],
+        "searchText": "Seznam chyb a problémů zjištěných při plánování výroby."
+    },
+    {
+        "imageId": "image139",
+        "objectType": "erpForm",
+        "screenTitle": "Měkká fixace výrobních operací",
+        "erpModule": "Výroba / Kapacitní plánování",
+        "semanticSummary": "Formulář pro měkkou fixaci výrobních operací na konkrétní zařízení a čas.",
+        "businessProcess": "Ruční optimalizace výrobního plánu a kapacit.",
+        "importantFields": [
+            "Pracovní datum",
+            "Identifikátor technologie",
+            "Mzdový lístek",
+            "Kód operace",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení",
+            "Zbývá vykázat",
+            "Název zařízení",
+            "Identifikátor zařízení"
+        ],
+        "actions": [],
+        "ocrText": "Měkká fixace výrobních operací Plánovaný čas zahájení",
+        "keywords": [
+            "kapacity",
+            "fixace operací",
+            "výroba",
+            "plánování"
+        ],
+        "searchText": "Ruční měkká fixace výrobních operací na zařízení a časové sloty."
+    },
+    {
+        "imageId": "image140",
+        "objectType": "erpForm",
+        "screenTitle": "Měkká fixace výrobních operací",
+        "erpModule": "Výroba / Kapacitní plánování",
+        "semanticSummary": "Alternativní pohled na fixaci výrobních operací a jejich přiřazení na výrobní zařízení.",
+        "businessProcess": "Kapacitní plánování a optimalizace výrobních zdrojů.",
+        "importantFields": [
+            "Zdroj",
+            "Cíl",
+            "Plánovaný čas zahájení",
+            "Plánovaný čas ukončení",
+            "Zbývá vykázat",
+            "Vykázaná spotřeba času",
+            "Název zařízení"
+        ],
+        "actions": [],
+        "ocrText": "Měkká fixace výrobních operací Frézka Multicam 300",
+        "keywords": [
+            "kapacitní plán",
+            "výrobní operace",
+            "zařízení",
+            "fixace"
+        ],
+        "searchText": "Fixace výrobních operací na konkrétní výrobní zařízení."
+    },
+    {
+        "imageId": "image141",
+        "objectType": "erpForm",
+        "screenTitle": "Součtovaný seznam zboží pro objednání",
+        "erpModule": "Nákup / MRP",
+        "semanticSummary": "Souhrnný seznam materiálu doporučeného k objednání s možností hromadné tvorby objednávek.",
+        "businessProcess": "MRP nákup a doplnění zásob.",
+        "importantFields": [
+            "Název zboží",
+            "Kód zboží",
+            "MJ",
+            "K objednání",
+            "Datum dodání",
+            "Dodavatel"
+        ],
+        "actions": [
+            "Plán stavu zásob",
+            "Stav zásob",
+            "Číselník zboží",
+            "Podmínky - nákup",
+            "Tvorba poptávek",
+            "Tvorba vyd. obj.",
+            "Tvorba int.př.obj.",
+            "Tvorba int vyd.obj.",
+            "Tvorba vyr.zak."
+        ],
+        "ocrText": "Součtovaný seznam zboží pro objednání Tvorba vyd.obj.",
+        "keywords": [
+            "MRP",
+            "objednání",
+            "zásoby",
+            "nákup",
+            "materiál"
+        ],
+        "searchText": "Souhrnný seznam materiálu a zboží doporučeného k objednání."
+    },
+    {
+        "imageId": "image142",
+        "objectType": "erpForm",
+        "screenTitle": "Pracovní výkazy - likvidace operací",
+        "erpModule": "Výroba / Výkazy práce",
+        "semanticSummary": "Likvidace a vyhodnocení výrobních operací na základě pracovních výkazů.",
+        "businessProcess": "Evidence práce a spotřeby času ve výrobě.",
+        "importantFields": [
+            "Název operace",
+            "Výrobní příkaz",
+            "Technologie",
+            "Tarifní třída",
+            "Sazba",
+            "Množství",
+            "Čas kusový",
+            "Čas celkem",
+            "Vykázáno",
+            "Vykázaná spotřeba času",
+            "Cena vykázaná",
+            "Stav zpracování výkazu"
+        ],
+        "actions": [
+            "Nářadí",
+            "Skladové doklady",
+            "Seznam použitých RA",
+            "Neshody",
+            "Hlášení neshod",
+            "Korekce",
+            "Vykázané časy",
+            "Tisk"
+        ],
+        "ocrText": "Pracovní výkazy likvidace operací Vykázaná spotřeba času",
+        "keywords": [
+            "pracovní výkazy",
+            "výroba",
+            "operace",
+            "vykazování",
+            "čas"
+        ],
+        "searchText": "Likvidace výrobních operací a evidence vykázané práce a času."
+    },
+    {
+        "imageId": "image144",
+        "objectType": "erpForm",
+        "screenTitle": "Karta majetku dlouhodobého CZ",
+        "erpModule": "Majetek",
+        "semanticSummary": "Karta dlouhodobého majetku obsahující evidenční, účetní a daňové údaje o majetku.",
+        "businessProcess": "Evidence a správa dlouhodobého majetku.",
+        "importantFields": [
+            "Název majetku",
+            "Číslo majetku",
+            "Datum pořízení",
+            "Způsob nabytí",
+            "Dodavatel",
+            "Výrobní číslo",
+            "Věcné třídění",
+            "Čárový kód",
+            "Účetní měna",
+            "Obsluha"
+        ],
+        "actions": [
+            "Přílohy",
+            "Nadřízená karta",
+            "Finanční doklady",
+            "Umístění",
+            "Tisk",
+            "Podřízené karty",
+            "Parametry statku",
+            "Inventarizace",
+            "Historie karty",
+            "Kontrola karty",
+            "Příslušenství",
+            "OK"
+        ],
+        "ocrText": "Karta majetku dlouhodobého CZ Tahač MAN TGX18.46 Euro6",
+        "keywords": [
+            "majetek",
+            "dlouhodobý majetek",
+            "evidence majetku",
+            "inventarizace"
+        ],
+        "searchText": "Karta dlouhodobého majetku s evidenčními, účetními a daňovými údaji."
+    },
+    {
+        "imageId": "image145",
+        "objectType": "erpForm",
+        "screenTitle": "Skladová příjemka - nákup",
+        "erpModule": "Sklad / Nákup",
+        "semanticSummary": "Skladová příjemka vytvořená z dodacího listu pro příjem materiálu od dodavatele.",
+        "businessProcess": "Naskladnění materiálu z nákupu.",
+        "importantFields": [
+            "Číslo skladové příjemky",
+            "Evidenční číslo dodacího listu",
+            "Přijímací sklad",
+            "Datum vytvoření",
+            "Hospodářské středisko",
+            "Kód akce",
+            "Dodavatel",
+            "Způsob dopravy",
+            "Poznámka",
+            "Cena celkem",
+            "Stav skladového dokladu"
+        ],
+        "actions": [
+            "Tvorba int. výdejky",
+            "Vykrývání dokladů",
+            "Zakladnit",
+            "Položky dokladu",
+            "Další informace",
+            "Stornovat doklad",
+            "Tisk"
+        ],
+        "ocrText": "Skladová příjemka nákup Dodavatel TESKOL s.r.o.",
+        "keywords": [
+            "skladová příjemka",
+            "nákup",
+            "materiál",
+            "dodavatel",
+            "sklad"
+        ],
+        "searchText": "Skladová příjemka pro příjem materiálu od dodavatele na sklad."
+    },
+    {
+        "imageId": "image146",
+        "objectType": "erpTable",
+        "screenTitle": "Položky skladové příjemky",
+        "erpModule": "Sklad / Nákup",
+        "semanticSummary": "Seznam položek přijatých na sklad v rámci skladové příjemky.",
+        "businessProcess": "Evidence přijatého materiálu a zboží na sklad.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Přijato",
+            "Skladová MJ",
+            "Cena za jednotku",
+            "Cena celkem",
+            "Kód akce",
+            "Hospodářské středisko"
+        ],
+        "actions": [],
+        "ocrText": "Položky skladové příjemky Hlavové složení FSA integrované",
+        "keywords": [
+            "položky příjemky",
+            "materiál",
+            "zboží",
+            "sklad"
+        ],
+        "searchText": "Seznam položek přijatých na sklad včetně množství a cen."
+    },
+    {
+        "imageId": "image147",
+        "objectType": "erpForm",
+        "screenTitle": "Skladová příjemka - nákup",
+        "erpModule": "Sklad / Nákup",
+        "semanticSummary": "Detail skladové příjemky pro příjem materiálu z nákupu.",
+        "businessProcess": "Příjem materiálu na sklad.",
+        "importantFields": [
+            "Číslo skladové příjemky",
+            "Dodavatel",
+            "Přijímací sklad",
+            "Datum vytvoření",
+            "Cena celkem",
+            "Stav skladového dokladu"
+        ],
+        "actions": [
+            "Zakladnit",
+            "Položky dokladu",
+            "Tisk"
+        ],
+        "ocrText": "Skladová příjemka nákup Promítnut do stavu zásob",
+        "keywords": [
+            "sklad",
+            "příjemka",
+            "nákup",
+            "zásoby"
+        ],
+        "searchText": "Detail skladové příjemky a evidence přijatého materiálu."
+    },
+    {
+        "imageId": "image148",
+        "objectType": "erpTable",
+        "screenTitle": "Položky skladové příjemky",
+        "erpModule": "Sklad / Nákup",
+        "semanticSummary": "Tabulka položek skladové příjemky s cenami a množstvím přijatého zboží.",
+        "businessProcess": "Evidence skladových příjmů.",
+        "importantFields": [
+            "Kód zboží",
+            "Název zboží",
+            "Přijato",
+            "Cena za jednotku",
+            "Cena celkem",
+            "Kód akce"
+        ],
+        "actions": [],
+        "ocrText": "Položky skladové příjemky Náboj Quando 36 děr",
+        "keywords": [
+            "příjemka",
+            "položky",
+            "materiál",
+            "zásoby"
+        ],
+        "searchText": "Položky skladové příjemky včetně cen a množství."
+    },
+    {
+        "imageId": "image149",
+        "objectType": "erpDialog",
+        "screenTitle": "Parametry účetní sestavy",
+        "erpModule": "Finance / Reporting",
+        "semanticSummary": "Dialog pro nastavení parametrů účetní sestavy a filtrování podle dimenzí.",
+        "businessProcess": "Tvorba účetních reportů a analýz.",
+        "importantFields": [
+            "Datum od",
+            "Datum do",
+            "Rozpočet",
+            "Středisko",
+            "Akce",
+            "Kalkulační jednice",
+            "Obor",
+            "Zdroj",
+            "Okruh",
+            "Zobrazit rozpočty",
+            "Počet desetinných míst"
+        ],
+        "actions": [
+            "OK",
+            "Storno",
+            "Zadání intervalu"
+        ],
+        "ocrText": "Parametry účetní sestavy Datum od Datum do Rozpočet",
+        "keywords": [
+            "účetní sestava",
+            "reporting",
+            "finance",
+            "dimenze"
+        ],
+        "searchText": "Nastavení parametrů účetní sestavy a filtrování podle účetních dimenzí."
+    },
+    {
+        "imageId": "image150",
+        "objectType": "erpForm",
+        "screenTitle": "Interní objednávka vydaná",
+        "erpModule": "Interní logistika / Servis",
+        "semanticSummary": "Interní vydaná objednávka na materiál mezi organizačními jednotkami.",
+        "businessProcess": "Interní požadavek na materiál nebo služby.",
+        "importantFields": [
+            "Evidenční číslo objednávky",
+            "Typ objednávky",
+            "Řada dokladu",
+            "Datum vytvoření",
+            "Požadované datum dodání",
+            "Vlastní organizační jednotka",
+            "Název vlastní org. jednotky",
+            "Kód akce",
+            "Hospodářské středisko",
+            "Stav schvalování",
+            "Ceny jsou uváděny"
+        ],
+        "actions": [],
+        "ocrText": "Interní objednávka vydaná Požadavek na materiál",
+        "keywords": [
+            "interní objednávka",
+            "materiál",
+            "servis",
+            "logistika"
+        ],
+        "searchText": "Interní vydaná objednávka na materiál mezi organizačními jednotkami."
+    },
+    {
+        "imageId": "image152",
+        "objectType": "erpForm",
+        "screenTitle": "Definice datových kostek",
+        "erpModule": "BI / OLAP / Reporting",
+        "semanticSummary": "Správa OLAP datových kostek a jejich dimenzí pro analytické a manažerské reporty.",
+        "businessProcess": "Definice analytických datových modelů pro reporting a controlling.",
+        "importantFields": [
+            "Název kostky",
+            "Popis datové kostky",
+            "Název dimenze",
+            "Název datového řezu",
+            "Maximální úroveň"
+        ],
+        "actions": [
+            "Dimenze",
+            "Vazby",
+            "Kalkulace",
+            "KPI",
+            "Role"
+        ],
+        "ocrText": "Definice datových kostek Účetnictví OLAP Dimenze kostky",
+        "keywords": [
+            "OLAP",
+            "datová kostka",
+            "BI",
+            "reporting",
+            "KPI",
+            "účetnictví"
+        ],
+        "searchText": "Definice OLAP datových kostek a dimenzí pro analytické reporty a controlling."
+    },
+    {
+        "imageId": "image24",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "data-model",
+        "title": "Grafický náhled datového řezu ERP systému",
+        "description": "Diagram zobrazující entity/datové řezy ERP systému a vazby mezi nimi v oblasti výroby, skladů, produktů a dokumentů.",
+        "semanticSummary": [
+            "Datový model ERP systému",
+            "Hierarchie a vazby mezi business entitami",
+            "Vztahy mezi produkty, sklady, výrobními zakázkami a dokumenty",
+            "Technologické a kusovníkové vazby",
+            "OLAP/datový pohled nad ERP strukturou"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "entity-network",
+                "label": "Datové entity a vazby",
+                "elements": [
+                    "Doklady",
+                    "Položky dokladů",
+                    "Produkty",
+                    "Produkt - kusovník",
+                    "Produkt - technologická vazba",
+                    "Výrobní zakázky",
+                    "Objednávky přijaté",
+                    "Plán výroby",
+                    "Skladové jednotky",
+                    "Měrné jednotky"
+                ]
+            },
+            {
+                "blockType": "relationship-map",
+                "label": "Relace mezi objekty",
+                "elements": [
+                    "1:N vazby",
+                    "N:N vazby",
+                    "Hierarchické vazby",
+                    "Technologické návaznosti"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image25",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "ui-layout",
+        "title": "Architektura uživatelského rozhraní ERP systému",
+        "description": "Popis hlavních pracovních ploch ERP aplikace včetně navigace, formulářů, systémové nabídky a pracovních panelů.",
+        "semanticSummary": [
+            "Rozložení ERP uživatelského rozhraní",
+            "Navigační panel ERP systému",
+            "Pracovní plochy a formuláře",
+            "Nástrojové lišty a systémové menu",
+            "Desktopové ERP rozhraní"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "ui-regions",
+                "label": "Hlavní oblasti aplikace",
+                "elements": [
+                    "Navigační panel",
+                    "Formulář",
+                    "Systémová nabídka",
+                    "Nástrojová lišta",
+                    "Příruční nabídka",
+                    "Zástupce na ploše",
+                    "Záložky",
+                    "Minimalizované formuláře"
+                ]
+            },
+            {
+                "blockType": "workspace-layout",
+                "label": "Rozložení pracovní plochy",
+                "elements": [
+                    "Okno ERP",
+                    "Centrální formulář",
+                    "Panel funkcí",
+                    "Stromová navigace"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image135",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "print-report",
+        "title": "Výrobní průvodka s čárovými kódy",
+        "description": "Tiskový výrobní dokument obsahující výrobní operace, materiál, plánované časy a identifikační čárové kódy.",
+        "semanticSummary": [
+            "Výrobní tiskový dokument",
+            "Výrobní průvodka",
+            "Čárové kódy ve výrobě",
+            "Výrobní operace a materiály",
+            "Tiskový výstup ERP"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "document-header",
+                "label": "Hlavička dokumentu",
+                "elements": [
+                    "Číslo výrobního příkazu",
+                    "Čárový kód dokumentu",
+                    "Datum",
+                    "Plánované termíny"
+                ]
+            },
+            {
+                "blockType": "material-section",
+                "label": "Materiály a polotovary",
+                "elements": [
+                    "Kód materiálu",
+                    "Požadované množství",
+                    "Čárové kódy položek"
+                ]
+            },
+            {
+                "blockType": "operations-section",
+                "label": "Výrobní operace",
+                "elements": [
+                    "Operace",
+                    "Technologie",
+                    "Časy operací",
+                    "Mzdy",
+                    "Výkazy práce"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image138",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "print-report",
+        "title": "Tisková poptávka vydaná",
+        "description": "Obchodní tiskový dokument ERP systému obsahující dodavatele, odběratele, položky a finanční souhrny.",
+        "semanticSummary": [
+            "Obchodní tiskový dokument",
+            "Poptávka vydaná",
+            "Dodavatelsko-odběratelský dokument",
+            "ERP tiskový formulář",
+            "Finanční a obchodní údaje"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "partner-section",
+                "label": "Dodavatel a odběratel",
+                "elements": [
+                    "Adresa",
+                    "IČO",
+                    "DIČ",
+                    "Kontaktní údaje"
+                ]
+            },
+            {
+                "blockType": "document-items",
+                "label": "Položky dokumentu",
+                "elements": [
+                    "Kód zboží",
+                    "Množství",
+                    "Cena",
+                    "DPH"
+                ]
+            },
+            {
+                "blockType": "financial-summary",
+                "label": "Finanční souhrn",
+                "elements": [
+                    "Cena bez DPH",
+                    "Cena s DPH",
+                    "Celková hodnota"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image143",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "barcode-report",
+        "title": "Tisk QR kódů",
+        "description": "Tiskový výstup obsahující sérii QR kódů a identifikačních řetězců pro logistiku nebo výrobu.",
+        "semanticSummary": [
+            "QR kódy v ERP",
+            "Logistické identifikátory",
+            "Tisk identifikačních štítků",
+            "Sériové značení",
+            "Automatická identifikace"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "qr-code-list",
+                "label": "Seznam QR kódů",
+                "elements": [
+                    "QR kód",
+                    "Identifikační řetězec",
+                    "Sériové označení"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image151",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "system-architecture",
+        "title": "Architektura ERP systému",
+        "description": "Schéma architektury ERP systému zahrnující servery, klientská zařízení, mobilní zařízení a síťovou infrastrukturu.",
+        "semanticSummary": [
+            "Architektura ERP systému",
+            "Klient-server architektura",
+            "Mobilní terminály",
+            "Síťová infrastruktura",
+            "ERP hardware prostředí"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "infrastructure-components",
+                "label": "Systémové komponenty",
+                "elements": [
+                    "Server",
+                    "Datové úložiště",
+                    "Desktop klient",
+                    "Mobilní terminál",
+                    "Uživatel",
+                    "ERP server"
+                ]
+            },
+            {
+                "blockType": "network-topology",
+                "label": "Komunikační architektura",
+                "elements": [
+                    "Síťové propojení",
+                    "Klientské přístupy",
+                    "Mobilní komunikace"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image153",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "analytics-dashboard",
+        "title": "Analýza nákladů",
+        "description": "Manažerský dashboard zobrazující strukturu nákladů podle skupin účtů a hospodářských středisek.",
+        "semanticSummary": [
+            "Analytický dashboard ERP",
+            "Analýza účetních dat",
+            "Struktura nákladů",
+            "Finanční reporting",
+            "Manažerské grafy"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "filters-panel",
+                "label": "Filtry analýzy",
+                "elements": [
+                    "Časové období",
+                    "Hospodářské středisko",
+                    "Skupiny účtů"
+                ]
+            },
+            {
+                "blockType": "chart-section",
+                "label": "Graf nákladů",
+                "elements": [
+                    "Koláčový graf",
+                    "Podíl nákladových skupin",
+                    "Souhrnné hodnoty"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image154",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "analytics-dashboard",
+        "title": "Prodej a marže YTD",
+        "description": "Dashboard zobrazující vývoj prodejů a marží v čase včetně filtrů a KPI ukazatelů.",
+        "semanticSummary": [
+            "Prodejní dashboard",
+            "Analýza marží",
+            "YTD reporting",
+            "KPI ukazatele",
+            "Graf prodejů"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "filters-panel",
+                "label": "Filtry dashboardu",
+                "elements": [
+                    "Rok",
+                    "Firma",
+                    "Odběratel",
+                    "Zboží"
+                ]
+            },
+            {
+                "blockType": "kpi-section",
+                "label": "KPI ukazatele",
+                "elements": [
+                    "Prodej YTD",
+                    "Marže YTD",
+                    "Marže %"
+                ]
+            },
+            {
+                "blockType": "charts-section",
+                "label": "Grafy vývoje",
+                "elements": [
+                    "Trend prodejů",
+                    "Trend marže",
+                    "Časový vývoj"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image155",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "hardware-specification",
+        "title": "Hardwarová konfigurace projektu",
+        "description": "Technická specifikace serverové a síťové infrastruktury včetně serveru Dell PowerEdge, NAS úložiště a software licencí.",
+        "semanticSummary": [
+            "Hardwarová konfigurace",
+            "Serverová infrastruktura",
+            "Projektová IT sestava",
+            "Síťové komponenty",
+            "Technická specifikace hardware"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "server-configuration",
+                "label": "Serverová konfigurace",
+                "elements": [
+                    "Dell PowerEdge R570",
+                    "CPU",
+                    "RAM",
+                    "Diskové pole",
+                    "RAID",
+                    "Windows Server"
+                ]
+            },
+            {
+                "blockType": "network-components",
+                "label": "Síťové komponenty",
+                "elements": [
+                    "SFP+ kabely",
+                    "Síťové adaptéry"
+                ]
+            },
+            {
+                "blockType": "storage-components",
+                "label": "Datová úložiště",
+                "elements": [
+                    "Synology NAS",
+                    "Disky HDD",
+                    "Zálohování"
+                ]
+            },
+            {
+                "blockType": "software-licenses",
+                "label": "Software a licence",
+                "elements": [
+                    "Windows Server licence",
+                    "NAKIVO Backup",
+                    "CAL licence"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image1",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "concept-diagram",
+        "title": "Business procesní orientace organizace",
+        "description": "Konceptuální diagram zobrazující vztah mezi informačním systémem, schopnostmi organizace, organizační strukturou, firemními procesy a firemními cíli v kontextu okolního prostředí.",
+        "semanticSummary": [
+            "Business procesní řízení",
+            "Procesní orientace firmy",
+            "Vztah procesů, IS a organizace",
+            "Podpora firemních cílů",
+            "Enterprise architecture koncept"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "concept-elements",
+                "label": "Hlavní koncepty",
+                "elements": [
+                    "IS (informace)",
+                    "Schopnosti",
+                    "Organizační uspořádání",
+                    "Firemní procesy",
+                    "Cíle",
+                    "Okolí organizace"
+                ]
+            },
+            {
+                "blockType": "relationship-flow",
+                "label": "Vazby a podpora procesů",
+                "elements": [
+                    "Podpora procesů informacemi",
+                    "Integrace schopností",
+                    "Procesní orientace",
+                    "Vazba na zákazníky"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image2",
+        "artifactCategory": "visual-artifact",
+        "visualArtifactType": "concept-diagram",
+        "title": "BPM - Business Process Model",
+        "description": "Konceptuální schéma business process managementu zobrazující propojení procesů, činností, kompetencí a informačních schopností organizace.",
+        "semanticSummary": [
+            "Business Process Management",
+            "Procesní modelování",
+            "Kompetence a činnosti",
+            "Procesní řízení organizace",
+            "BPM analýza"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "bpm-domains",
+                "label": "Domény BPM",
+                "elements": [
+                    "Proces",
+                    "Činnost",
+                    "Kompetence",
+                    "Informační schopnost"
+                ]
+            },
+            {
+                "blockType": "business-analysis-context",
+                "label": "Oblasti využití BPM",
+                "elements": [
+                    "Modelování procesů",
+                    "Řízení kompetencí",
+                    "Informační podpora",
+                    "Optimalizace procesů",
+                    "Analýza workflow",
+                    "Řízení organizace"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image5",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Tisk výrobní dokumentace",
+        "description": "Procesní diagram zobrazující tisk výrobní dokumentace a distribuci průvodek ve výrobě.",
+        "semanticSummary": [
+            "Výrobní proces",
+            "Tisk průvodek",
+            "Výrobní dokumentace",
+            "Distribuce výrobních příkazů",
+            "Příprava výroby"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-start-end",
+                "label": "Procesní tok",
+                "elements": [
+                    "Termín tisku výrobních příkazů",
+                    "Tisk výrobní dokumentace",
+                    "Výroba připravena"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Vedoucí výroby"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image6",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Terminálové řízení výroby",
+        "description": "Procesní diagram obsluhy výroby přes terminály včetně zahájení operací, evidence práce, filtrování a ukončení výrobních operací.",
+        "semanticSummary": [
+            "MES terminály",
+            "Řízení výroby",
+            "Výrobní operace",
+            "Evidence práce",
+            "Výrobní workflow"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Výrobní operace",
+                "elements": [
+                    "Volba technologie",
+                    "Zobrazení plánu",
+                    "Akce obsluhy",
+                    "Zahájení práce",
+                    "Přerušení práce",
+                    "Zadání hodnot",
+                    "Tisk etiket",
+                    "Filtrace dat",
+                    "Ukončení operace"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodovací uzly",
+                "elements": [
+                    "Volba technologie",
+                    "Akce",
+                    "Konec operace"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Mistr",
+                    "IS"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image7",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Výdej materiálu do výroby",
+        "description": "Proces automatizovaného výdeje materiálu nebo polotovarů do výroby pomocí čárových kódů.",
+        "semanticSummary": [
+            "Výdej materiálu",
+            "Skladová logistika",
+            "Čárové kódy",
+            "Automatizovaný sklad",
+            "Výroba"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-flow",
+                "label": "Tok procesu",
+                "elements": [
+                    "Žádanka materiálu",
+                    "Načtení ČK a výdej ze skladu",
+                    "Podklad k účetnictví"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Skladník"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image8",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Proces vystavení nákupní objednávky",
+        "description": "Procesní diagram tvorby a schvalování nákupních objednávek.",
+        "semanticSummary": [
+            "Nákupní proces",
+            "Schvalování objednávek",
+            "Workflow",
+            "Nákupní objednávka",
+            "Procurement"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Aktivity",
+                "elements": [
+                    "Analýza návrhu nákupu",
+                    "Vystavení nákupní objednávky",
+                    "Odeslání objednávky"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Objednat?",
+                    "Schvalovaná?"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Pracovník nákupu"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image9",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Příjem a uskladnění nakoupených artiklů",
+        "description": "Proces příjmu, evidence a finálního uskladnění nakoupeného materiálu.",
+        "semanticSummary": [
+            "Příjem zboží",
+            "Skladové hospodářství",
+            "Šarže a expirace",
+            "Skladová evidence",
+            "Logistika"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Skladové operace",
+                "elements": [
+                    "Převzetí nakoupených artiklů",
+                    "Záznam dodacího listu do IS",
+                    "Finální uskladnění"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Skladník"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image10",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Evidence kontroly a řešení vady",
+        "description": "Výřez procesního diagramu zachycující evidenci kontroly a návrh řešení vady.",
+        "semanticSummary": [
+            "Kontrola kvality",
+            "Evidence vad",
+            "Technik",
+            "Řešení problému",
+            "Quality management"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-step",
+                "label": "Kontrola",
+                "elements": [
+                    "Informace o provedené kontrole",
+                    "Popis vady",
+                    "Návrh řešení"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Technik"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image11",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Rozhodnutí o TPV",
+        "description": "Jednoduchý rozhodovací uzel procesního diagramu pro určení TPV.",
+        "semanticSummary": [
+            "Rozhodovací uzel",
+            "TPV",
+            "Workflow",
+            "Procesní logika"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "decision-point",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Je TPV?"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image12",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Volba dodacího listu",
+        "description": "Procesní krok výběru dodacího listu pro další zpracování na terminálu.",
+        "semanticSummary": [
+            "Dodací list",
+            "Terminál",
+            "Logistika",
+            "Skladový proces"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-step",
+                "label": "Výběr dokumentu",
+                "elements": [
+                    "Dodák k dispozici",
+                    "Zboží na rampě",
+                    "Volba DL"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image13",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Řešení problému v plánu výroby",
+        "description": "Procesní diagram řešení problémů ve výrobním plánu a přeplánování výroby.",
+        "semanticSummary": [
+            "Plánování výroby",
+            "Řešení konfliktů",
+            "Přeplánování",
+            "Kapacitní plánování",
+            "Výrobní management"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Aktivity",
+                "elements": [
+                    "Posouzení problému",
+                    "Rozhodnutí",
+                    "Přeplánování výroby",
+                    "Jednání se zákazníkem"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Dle rozhodnutí"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image14",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Obchodní návštěva a nabídka",
+        "description": "Proces obchodní návštěvy zákazníka včetně tvorby nabídky, vzorků a schvalování.",
+        "semanticSummary": [
+            "CRM",
+            "Obchodní proces",
+            "Obchodní návštěva",
+            "Cenová nabídka",
+            "Schvalování nabídky"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Obchodní aktivity",
+                "elements": [
+                    "Specifikace plánu návštěv",
+                    "Jednání se zákazníkem",
+                    "Založení nového zákazníka",
+                    "Specifikace nabídky",
+                    "Posouzení nabídky",
+                    "Nastavení individuálních cen"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Výsledek?",
+                    "Nový zákazník?",
+                    "Vzorek?",
+                    "Objednávka?",
+                    "Změna ceny?",
+                    "Schváleno?"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Obchodní zástupce",
+                    "KAM"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image15",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Doplňování skladu obchodního zástupce",
+        "description": "Proces vyskladnění a doplnění zásob obchodního zástupce.",
+        "semanticSummary": [
+            "Skladová logistika",
+            "Obchodní zástupce",
+            "Vychystání zboží",
+            "Distribuce",
+            "Expedice"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Logistické aktivity",
+                "elements": [
+                    "Požadavek na doplnění skladu",
+                    "Vychystání objednaných produktů",
+                    "Výdej ze skladu",
+                    "Příjem na sklad obchodního zástupce"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Osobní odběr?"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image16",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Prodej ze skladu",
+        "description": "Proces prodeje produktů ze skladu včetně výdeje a vystavení dokladů.",
+        "semanticSummary": [
+            "Prodej",
+            "Sklad",
+            "Dodací list",
+            "Příjmový doklad",
+            "Obchodní proces"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Prodejní proces",
+                "elements": [
+                    "Záznam objednávky do IS",
+                    "Vystavení DL",
+                    "Výdej prodaných produktů",
+                    "Vystavení příjmového dokladu"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Má skladem?",
+                    "Hotovo?"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image17",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Import objednávek",
+        "description": "Proces importu přijatých objednávek z různých zdrojů do IS.",
+        "semanticSummary": [
+            "EDI",
+            "Import objednávek",
+            "SmartPOS",
+            "Automatizace prodeje",
+            "Integrace systémů"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Importní aktivity",
+                "elements": [
+                    "Načtení PO ze SmartPOS",
+                    "Načtení PO z EDI",
+                    "Zadání PO do IS",
+                    "Potvrzení PO"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Prodej"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image18",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Tvorba a tisk dodacích listů",
+        "description": "Proces expedice zahrnující tisk dodacích listů a přípravu balení.",
+        "semanticSummary": [
+            "Expedice",
+            "Dodací list",
+            "Vychystávání",
+            "Balení",
+            "Logistika"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Expediční aktivity",
+                "elements": [
+                    "Tvorba a tisk vystavených DL",
+                    "Specifikace vychystávacího balení",
+                    "Přemístění připravovaných artiklů"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Expedient"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image19",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Expedice a doprava",
+        "description": "Proces nakládky a expedice zboží včetně řešení konsignačních skladů.",
+        "semanticSummary": [
+            "Doprava",
+            "Expedice",
+            "Konsignační sklad",
+            "Nakládka",
+            "Logistika"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Expedice",
+                "elements": [
+                    "Vlastní expedice řidičem",
+                    "Vlastní expedice",
+                    "Nákup z konsignačního skladu"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Vlastní doprava?",
+                    "Konsignační?",
+                    "Interní?"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Řidič",
+                    "Expedient"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image20",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Plánování výroby",
+        "description": "Komplexní procesní diagram plánování výroby včetně kapacit, materiálu a nástrojů.",
+        "semanticSummary": [
+            "APS",
+            "Plánování výroby",
+            "Kapacitní plánování",
+            "Materiálové plánování",
+            "Výrobní management"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Plánovací aktivity",
+                "elements": [
+                    "Výpočet plánů",
+                    "Možnost rozšíření kapacit",
+                    "Možnost zajištění materiálu",
+                    "Možnost zajištění nástrojů",
+                    "Změna výrobních požadavků",
+                    "Zpřesnění pořadí výrobních příkazů"
+                ]
+            },
+            {
+                "blockType": "decision-points",
+                "label": "Rozhodnutí",
+                "elements": [
+                    "Kapacity?",
+                    "Materiál?",
+                    "Nástroje?",
+                    "Změna?",
+                    "Změna požadavků?",
+                    "Fixovat?"
+                ]
+            },
+            {
+                "blockType": "roles",
+                "label": "Role",
+                "elements": [
+                    "Vedoucí výroby"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image21",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Procesní diagram prezentační akce",
+        "description": "Ukázkový procesní diagram přípravy a realizace prezentační akce novinek.",
+        "semanticSummary": [
+            "Procesní model",
+            "Workflow",
+            "Marketingová akce",
+            "Organizace akce",
+            "BPM diagram"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "process-activities",
+                "label": "Aktivity",
+                "elements": [
+                    "Stanovení termínu a místa",
+                    "Stanovení programu",
+                    "Technické zabezpečení",
+                    "Pozvánka na akci",
+                    "Příprava produktů",
+                    "Prezentace novinek",
+                    "Poděkování účastníkům",
+                    "Příprava tiskové zprávy",
+                    "Vyhodnocení akce"
+                ]
+            },
+            {
+                "blockType": "process-flow",
+                "label": "Workflow",
+                "elements": [
+                    "Start procesu",
+                    "Sekvenční tok aktivit",
+                    "Konec procesu"
+                ]
+            }
+        ]
+    },
+    {
+        "imageId": "image77",
+        "artifactCategory": "process-diagram",
+        "visualArtifactType": "business-process-flow",
+        "title": "Procesní diagram v ERP",
+        "description": "Uživatelské zobrazení procesního diagramu v ERP systému.",
+        "semanticSummary": [
+            "ERP workflow",
+            "Procesní diagram",
+            "Modelování procesů",
+            "BPM v ERP",
+            "Vizualizace workflow"
+        ],
+        "structuralBlocks": [
+            {
+                "blockType": "ui-process-model",
+                "label": "Procesní model",
+                "elements": [
+                    "Procesní kroky",
+                    "Workflow vazby",
+                    "Začátek procesu",
+                    "Konec procesu"
+                ]
+            },
+            {
+                "blockType": "process-activities",
+                "label": "Aktivity",
+                "elements": [
+                    "Stanovení programu akce",
+                    "Technické zabezpečení",
+                    "Prezentace novinek",
+                    "Vyhodnocení akce"
+                ]
+            }
+        ]
+    }
+]
