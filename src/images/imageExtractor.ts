@@ -63,10 +63,6 @@ export async function extractImages(
         );
 
         extractedImages.push(outputPath);
-
-        //       console.log(
-        //         `Extracted: ${imageName}`
-        //   );
     }
 
     return extractedImages;

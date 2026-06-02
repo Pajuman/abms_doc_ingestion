@@ -192,8 +192,6 @@ export async function parseDocx(
 
                     metadata: {
                         imageId: `img_${order}`,
-
-                        imagePath,
                     },
                 });
 

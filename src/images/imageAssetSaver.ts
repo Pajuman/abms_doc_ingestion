@@ -32,8 +32,4 @@ export function saveImageAssets(
         ),
         "utf-8"
     );
-
-    //   console.log(
-    //       `Saved image assets to ${outputPath}`
-    //   );
 }

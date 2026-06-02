@@ -29,18 +29,11 @@ async function main() {
 
     saveImageAssets(imageAssets);
 
-
-
     const parsedDocument =
         await parseDocx(
             documentPath,
             extractedImages
         );
-
-
-    //   console.log(
-    //       JSON.stringify(parsedDocument, null, 2)
-    //   );
 
     await saveParsedDocument(parsedDocument);
 }

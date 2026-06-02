@@ -11,9 +11,6 @@ export function buildImageAssets(
                 imageId: `img_${index
                     .toString()
                     .padStart(4, "0")}`,
-
-                imagePath,
-
                 fileName:
                     path.basename(imagePath),
             };
